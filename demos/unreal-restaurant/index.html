@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unreal Restaurant | Seasonal British Kitchen &amp; Bar in Fableton (Demo)</title>
+<meta name="description" content="Unreal Restaurant is a fictional restaurant created by TalkCX to demonstrate an AI host that answers calls and takes table bookings. Menu, opening hours, booking policy, private dining, allergens and FAQs.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2a24;--muted:#5d6b63;--green:#2f4a3a;--green-d:#22362a;--cream:#f8f3ea;--wine:#8c2f39;--gold:#c79a4b;--line:#e6dccb;--r:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,5.2vw,3.8rem)}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+h3{font-size:1.2rem;font-family:"DM Sans",sans-serif;font-weight:700}
+a{color:var(--wine)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:var(--ink);color:#fff;font-size:.85rem;text-align:center;padding:8px 16px}
+.demo-bar a{color:#f0c98a}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1140px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-size:1.35rem;color:var(--ink);text-decoration:none}
+.logo svg{width:34px;height:34px}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--wine)}
+.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{filter:brightness(.93)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.phone-link{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+@media(max-width:980px){.nav ul{display:none}}
+@media(max-width:520px){.phone-link{display:none}}
+.hero{background:linear-gradient(160deg,var(--green) 0%,var(--green-d) 100%);color:#fff;padding:76px 0 68px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(199,154,75,.28),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero .kicker{color:var(--gold)}
+.hero p.lead{font-size:1.2rem;color:#dfe8e2;max-width:34em}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.badges{display:flex;gap:10px;flex-wrap:wrap;padding:0;list-style:none;margin:0}
+.badges li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.hero-card{background:#fff;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-card h3{margin-top:0}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:7px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.closed td:last-child{color:var(--muted);font-weight:500}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+section{padding:72px 0}
+section.alt{background:var(--cream)}
+.kicker{color:var(--wine);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;margin-bottom:8px}
+.intro{max-width:740px;color:var(--muted);margin-bottom:36px}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card p{margin:.3em 0;color:var(--muted)}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--cream);display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:26px;height:26px;stroke:var(--wine);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tabs a{text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;border-radius:999px;font-weight:500;font-size:.92rem}
+.tabs a:hover{border-color:var(--wine);color:var(--wine)}
+.menu{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;margin-bottom:24px}
+.menu h3{font-family:"Playfair Display",serif;font-size:1.5rem;margin-bottom:4px}
+.menu .sub{color:var(--muted);margin:0 0 18px;font-size:.95rem}
+.menu h4{text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;color:var(--wine);margin:22px 0 6px}
+.dish{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish .n{font-weight:700}
+.dish .p{font-weight:700;white-space:nowrap}
+.dish .d{grid-column:1/-1;color:var(--muted);font-size:.95rem}
+.dish .a{grid-column:1/-1;font-size:.8rem;color:#7a6a4f}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;padding:1px 7px;border-radius:6px;margin-left:6px;vertical-align:middle;background:#e7efe9;color:var(--green)}
+.tag.vg{background:#dff0d8}
+.tag.gf{background:#f3e7cf;color:#7a5a1f}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+@media(max-width:820px){.menu-cols{grid-template-columns:1fr}.menu{padding:22px}}
+.note{font-size:.9rem;color:var(--muted);margin-top:12px}
+.policy li{margin-bottom:8px}
+.allergen-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.allergens{border-collapse:collapse;width:100%;font-size:.85rem;min-width:900px}
+.allergens th,.allergens td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:center}
+.allergens th{background:var(--cream);font-size:.72rem;text-transform:uppercase;letter-spacing:.03em;vertical-align:bottom}
+.allergens td:first-child,.allergens th:first-child{text-align:left;font-weight:500}
+.allergens td.y{color:var(--wine);font-weight:700}
+.allergens tr.grp td{background:#fbf8f2;font-weight:700;text-align:left;text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;color:var(--wine)}
+.callout{background:var(--wine);color:#fff;border-radius:24px;padding:36px}
+.callout a{color:#fff}
+.callout p{color:#f6dfe2}
+.pdr{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+@media(max-width:860px){.pdr{grid-template-columns:1fr}}
+.team .avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:1.5rem;color:#fff;margin-bottom:12px}
+.team .role{color:var(--wine);font-weight:700;font-size:.92rem;margin:0}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin:.6em 0 0}
+.book{background:var(--green);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.book .btn{background:#fff;color:var(--green)}
+.book p{color:#d5e2da}
+@media(max-width:800px){.book{grid-template-columns:1fr;padding:32px}}
+footer{background:var(--ink);color:#cbd5cf;padding:48px 0 28px;font-size:.95rem}
+footer a{color:#f0c98a}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+footer h3{color:#fff;font-size:1rem}
+.fine{border-top:1px solid #34423a;margin-top:32px;padding-top:18px;font-size:.82rem;color:#93a39a}
+/* PolyAI webchat (if added): pin launcher and panel to bottom right */
+#poly-ai-chat{top:auto!important;left:auto!important;right:24px!important;bottom:24px!important}
+@media(max-height:680px){#poly-ai-chat{bottom:8px!important}}
+@media(max-width:480px){#poly-ai-chat{right:8px!important}}
+</style>
+<script src="../../assets/js/analytics.js" defer></script>
+</head>
+<body>
+
+<div class="demo-bar">Demo website. Unreal Restaurant is a fictional restaurant created by <a href="https://talkcx.co.uk">TalkCX</a> to show an AI host that answers the phone and takes table bookings.</div>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#2f4a3a"/><path d="M14 9v9a3 3 0 0 0 2 2.8V31M12 9v6M16 9v6M26 31V9c-3 1-4 5-4 9 0 2 1 3 4 3" fill="none" stroke="#f0c98a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Unreal Restaurant
+    </a>
+    <ul>
+      <li><a href="#menus">Menus</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#booking">Booking policy</a></li>
+      <li><a href="#private-dining">Private dining</a></li>
+      <li><a href="#allergens">Allergens</a></li>
+      <li><a href="#visit">Find us</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <a class="phone-link" href="tel:+441632960123">01632 960 123</a>
+    <a class="btn" href="#book">Book a table</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Seasonal British kitchen &amp; bar in Fableton</div>
+      <h1>Good food, made with what's in season</h1>
+      <p class="lead">Unreal Restaurant is an independent 70-cover restaurant on Daydream Street, cooking modern British dishes from local farms and the south coast. Lunch and dinner Tuesday to Saturday, and a proper Sunday roast.</p>
+      <div class="ctas">
+        <a class="btn" href="#book">Book a table</a>
+        <a class="btn ghost" href="#menus">See the menus</a>
+      </div>
+      <ul class="badges">
+        <li>Bookings 7 days a week, 24 hours a day</li>
+        <li>Vegan &amp; gluten-free options</li>
+        <li>Private dining for up to 16</li>
+        <li>Children welcome</li>
+        <li>Step-free dining room</li>
+      </ul>
+    </div>
+    <div class="hero-card" id="hours">
+      <h3>Opening hours</h3>
+      <table class="hours">
+        <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+        <tr><td>Tuesday to Thursday</td><td>12:00 to 2:30pm<br>5:30 to 10:00pm</td></tr>
+        <tr><td>Friday and Saturday</td><td>12:00 to 2:30pm<br>5:30 to 10:30pm</td></tr>
+        <tr><td>Sunday</td><td>12:00 to 6:00pm</td></tr>
+      </table>
+      <p class="note">Last tables: 2:00pm at lunch, 9:00pm Tuesday to Thursday, 9:30pm Friday and Saturday, 5:00pm on Sunday. The bar stays open from 12:00 to 11:00pm Tuesday to Saturday with bar snacks between services. Bank holiday Mondays: open 12:00 to 5:00pm for Sunday lunch.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menus">
+  <div class="wrap">
+    <div class="kicker">Menus</div>
+    <h2>Our menus</h2>
+    <p class="intro">Menus change with the seasons and some dishes may sell out. Each dish lists the allergens it contains (see the <a href="#allergens">allergen key</a>). <span class="tag">V</span> vegetarian, <span class="tag vg">VG</span> vegan, <span class="tag gf">GF</span> made without gluten.</p>
+    <div class="tabs">
+      <a href="#a-la-carte">À la carte</a>
+      <a href="#set-lunch">Set lunch</a>
+      <a href="#sunday">Sunday roast</a>
+      <a href="#children-menu">Children's menu</a>
+      <a href="#drinks">Drinks</a>
+      <a href="#festive">Festive menu</a>
+    </div>
+
+    <div class="menu" id="a-la-carte">
+      <h3>À la carte</h3>
+      <p class="sub">Lunch and dinner, Tuesday to Saturday.</p>
+      <div class="menu-cols">
+        <div>
+          <h4>Starters</h4>
+          <div class="dish"><span class="n">Roast squash soup <span class="tag vg">VG</span></span><span class="p">£8</span><span class="d">Sage oil, toasted seeds, sourdough</span><span class="a">Allergens: cereals containing gluten, celery</span></div>
+          <div class="dish"><span class="n">Cured chalk-stream trout <span class="tag gf">GF</span></span><span class="p">£11</span><span class="d">Pickled cucumber, dill crème fraîche, horseradish</span><span class="a">Allergens: fish, milk, mustard</span></div>
+          <div class="dish"><span class="n">Crispy pig's cheek</span><span class="p">£10</span><span class="d">Celeriac remoulade, apple, crackling crumb</span><span class="a">Allergens: cereals containing gluten, eggs, celery, mustard</span></div>
+          <div class="dish"><span class="n">Burrata <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£11</span><span class="d">Blood orange, toasted hazelnuts, basil oil</span><span class="a">Allergens: milk, tree nuts (hazelnut)</span></div>
+          <div class="dish"><span class="n">Charred hispi cabbage <span class="tag vg">VG</span></span><span class="p">£9</span><span class="d">White miso butter, crispy shallots, sesame</span><span class="a">Allergens: soya, sesame, cereals containing gluten</span></div>
+          <div class="dish"><span class="n">Cornish mussels</span><span class="p">£12</span><span class="d">Cider, leeks, cream, grilled bread</span><span class="a">Allergens: molluscs, milk, cereals containing gluten, sulphites, celery</span></div>
+          <h4>Sides, all £5</h4>
+          <div class="dish"><span class="n">Beef dripping chips <span class="tag gf">GF</span></span><span class="p">£5</span><span class="d">Cooked in a dedicated fryer. Ask for vegan chips cooked in rapeseed oil.</span><span class="a">Allergens: none of the 14</span></div>
+          <div class="dish"><span class="n">Buttered greens <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: milk</span></div>
+          <div class="dish"><span class="n">Mash <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: milk</span></div>
+          <div class="dish"><span class="n">House salad <span class="tag vg">VG</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: mustard, sulphites</span></div>
+        </div>
+        <div>
+          <h4>Mains</h4>
+          <div class="dish"><span class="n">28-day aged sirloin, 250g <span class="tag gf">GF</span></span><span class="p">£32</span><span class="d">Beef dripping chips, watercress, peppercorn sauce</span><span class="a">Allergens: milk, celery, mustard, sulphites</span></div>
+          <div class="dish"><span class="n">Pan-roasted hake <span class="tag gf">GF</span></span><span class="p">£26</span><span class="d">Mussels, leeks, cider butter sauce</span><span class="a">Allergens: fish, molluscs, milk, sulphites</span></div>
+          <div class="dish"><span class="n">Roast chicken supreme <span class="tag gf">GF</span></span><span class="p">£23</span><span class="d">Wild mushrooms, crushed potatoes, tarragon jus</span><span class="a">Allergens: milk, celery, sulphites</span></div>
+          <div class="dish"><span class="n">Slow-cooked lamb shoulder</span><span class="p">£27</span><span class="d">Boulangère potatoes, salsa verde, spring greens</span><span class="a">Allergens: celery, mustard, sulphites, fish (anchovy in the salsa verde)</span></div>
+          <div class="dish"><span class="n">Wild mushroom &amp; chestnut pie <span class="tag">V</span></span><span class="p">£19</span><span class="d">Mash, buttered greens, onion gravy</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery</span></div>
+          <div class="dish"><span class="n">Spiced aubergine &amp; chickpeas <span class="tag vg">VG</span></span><span class="p">£18</span><span class="d">Flatbread, tahini, pomegranate, herbs</span><span class="a">Allergens: cereals containing gluten, sesame</span></div>
+          <div class="dish"><span class="n">The Unreal burger</span><span class="p">£18</span><span class="d">Dexter beef, smoked cheddar, pickles, brioche bun, fries</span><span class="a">Allergens: cereals containing gluten, milk, eggs, mustard, sesame, sulphites</span></div>
+          <h4>Desserts</h4>
+          <div class="dish"><span class="n">Sticky toffee pudding <span class="tag">V</span></span><span class="p">£9</span><span class="d">Toffee sauce, clotted cream</span><span class="a">Allergens: cereals containing gluten, eggs, milk</span></div>
+          <div class="dish"><span class="n">Dark chocolate tart <span class="tag">V</span></span><span class="p">£9</span><span class="d">Salted caramel, crème fraîche</span><span class="a">Allergens: cereals containing gluten, eggs, milk, soya</span></div>
+          <div class="dish"><span class="n">Lemon posset <span class="tag">V</span></span><span class="p">£8</span><span class="d">Shortbread, Yorkshire rhubarb</span><span class="a">Allergens: milk, cereals containing gluten</span></div>
+          <div class="dish"><span class="n">Blood orange sorbet <span class="tag vg">VG</span> <span class="tag gf">GF</span></span><span class="p">£7</span><span class="a">Allergens: none of the 14</span></div>
+          <div class="dish"><span class="n">British cheeses</span><span class="p">£12</span><span class="d">Three cheeses, chutney, oatcakes, celery</span><span class="a">Allergens: milk, cereals containing gluten, celery, sulphites</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g2">
+      <div class="menu" id="set-lunch">
+        <h3>Set lunch</h3>
+        <p class="sub">Tuesday to Friday, 12:00 to 2:30pm. Two courses £24, three courses £29.</p>
+        <div class="dish"><span class="n">Starter</span><span class="p"></span><span class="d">Roast squash soup, or cured chalk-stream trout</span></div>
+        <div class="dish"><span class="n">Main</span><span class="p"></span><span class="d">Roast chicken supreme, catch of the day, or spiced aubergine &amp; chickpeas</span></div>
+        <div class="dish"><span class="n">Dessert</span><span class="p"></span><span class="d">Lemon posset, or blood orange sorbet</span></div>
+        <p class="note">Not available on Saturdays, Sundays, bank holidays or in December.</p>
+      </div>
+      <div class="menu" id="sunday">
+        <h3>Sunday roast</h3>
+        <p class="sub">Sunday 12:00 to 6:00pm, and bank holiday Mondays. Served with Yorkshire pudding, roast potatoes, seasonal vegetables and gravy.</p>
+        <div class="dish"><span class="n">Roast sirloin of beef</span><span class="p">£27</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery, sulphites</span></div>
+        <div class="dish"><span class="n">Roast chicken</span><span class="p">£23</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery, sulphites</span></div>
+        <div class="dish"><span class="n">Nut roast <span class="tag">V</span></span><span class="p">£19</span><span class="d">Vegan version available with vegan gravy, no Yorkshire pudding</span><span class="a">Allergens: tree nuts (walnut, cashew), cereals containing gluten, celery</span></div>
+        <div class="dish"><span class="n">Children's roast (under 12)</span><span class="p">£12</span></div>
+        <p class="note">The à la carte menu is not served on Sundays. Gluten-free roast available with 24 hours' notice.</p>
+      </div>
+      <div class="menu" id="children-menu">
+        <h3>Children's menu</h3>
+        <p class="sub">Under 12s, every service. Two courses and a soft drink £12.</p>
+        <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Fish goujons and chips, mini cheeseburger, pasta with tomato sauce (vegan), or half portion of any roast on Sundays</span></div>
+        <div class="dish"><span class="n">Desserts</span><span class="p"></span><span class="d">Two scoops of ice cream, or a mini sticky toffee pudding</span></div>
+        <p class="note">Highchairs (we have 4) and colouring packs available. Please mention a highchair when you book.</p>
+      </div>
+      <div class="menu" id="drinks">
+        <h3>Drinks</h3>
+        <p class="sub">Full wine, beer and cocktail list in the restaurant.</p>
+        <div class="dish"><span class="n">House red, white or rosé</span><span class="p">£7.50 / £28</span><span class="d">175ml glass or bottle</span></div>
+        <div class="dish"><span class="n">English sparkling wine</span><span class="p">£11 / £52</span></div>
+        <div class="dish"><span class="n">Fableton Brewery pale ale, pint</span><span class="p">£6.20</span></div>
+        <div class="dish"><span class="n">Classic cocktails</span><span class="p">from £11</span></div>
+        <div class="dish"><span class="n">Alcohol-free cocktails and beers</span><span class="p">from £4.50</span></div>
+        <p class="note">Corkage: bring your own wine on Tuesdays only, £20 a bottle, up to 2 bottles per table. All wines contain sulphites.</p>
+      </div>
+    </div>
+
+    <div class="menu" id="festive">
+      <h3>Festive menu</h3>
+      <p class="sub">1 to 24 December, lunch and dinner. Three courses £45 per person, or £39 at lunch Tuesday to Friday. Groups of 7 or more eat from the festive menu throughout December.</p>
+      <div class="menu-cols">
+        <div>
+          <div class="dish"><span class="n">Starters</span><span class="p"></span><span class="d">Celeriac and chestnut soup (VG), smoked salmon with soda bread, or ham hock terrine with piccalilli</span></div>
+          <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Bronze turkey with all the trimmings, roast hake with mussel cream, or mushroom and chestnut Wellington (VG)</span></div>
+        </div>
+        <div>
+          <div class="dish"><span class="n">Desserts</span><span class="p"></span><span class="d">Christmas pudding with brandy custard, chocolate and clementine tart, or blood orange sorbet (VG)</span></div>
+          <p class="note">Closed 25 and 26 December and 1 January. Open New Year's Eve with a six-course tasting menu at £85 per person (bookings only, from 6:00pm).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="booking">
+  <div class="wrap">
+    <div class="kicker">Reservations</div>
+    <h2>Booking policy</h2>
+    <p class="intro">Book online, by phone on 01632 960 123, or with our AI host, which answers the phone 24 hours a day, 7 days a week. Bookings open 90 days ahead. You'll get a confirmation by email and text, and a reminder the day before.</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Table bookings</h3>
+        <ul class="policy">
+          <li><strong>1 to 6 guests:</strong> book online, by phone or with our AI host, any day and time we are open.</li>
+          <li><strong>7 to 12 guests:</strong> our team handles group bookings. Leave your details with our AI host and we will call you back within one working day. Groups need a £10 per person deposit, which comes off the bill.</li>
+          <li><strong>13 guests or more:</strong> please book the <a href="#private-dining">Cellar Room</a> or ask about exclusive hire.</li>
+          <li><strong>Table times:</strong> tables of 1 to 4 have 2 hours; tables of 5 or more have 2 hours 30 minutes. On Sunday all tables have 2 hours.</li>
+          <li><strong>Fully booked?</strong> Join the waiting list online or with our AI host and we will text you if a table comes up.</li>
+          <li><strong>Walk-ins</strong> are welcome at the bar (8 seats) and on the terrace (April to September, weather allowing), first come first served.</li>
+          <li>Tell us about birthdays, anniversaries, highchairs, wheelchair access or allergies when you book and we will add it to your reservation.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Cancellations and changes</h3>
+        <ul class="policy">
+          <li>You can move or cancel a booking free of charge up to <strong>24 hours</strong> before your booking time, online, by phone, with our AI host, or from the link in your confirmation.</li>
+          <li>We take card details (no charge) for Friday and Saturday dinner and for any table of 5 or more. For these bookings, cancelling with less than 24 hours' notice or not showing up costs <strong>£20 per person</strong>.</li>
+          <li>Group deposits (7 or more) are refunded in full if you cancel at least <strong>72 hours</strong> before. If your group gets smaller with less notice, we refund the deposit for up to 2 guests.</li>
+          <li>We hold tables for <strong>15 minutes</strong>. If you are running late, call us or tell our AI host and we will do our best to keep it.</li>
+          <li>A discretionary <strong>12.5% service charge</strong> is added to the bill. All of it goes to the team.</li>
+          <li>We accept all major cards, Apple Pay and Google Pay. We do not accept cash over £200 or cheques. Gift vouchers can be used against any bill.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="private-dining">
+  <div class="wrap">
+    <div class="kicker">Private dining and events</div>
+    <h2>The Cellar Room</h2>
+    <div class="pdr">
+      <div>
+        <p class="intro" style="margin-bottom:18px">Our private dining room sits in the old brick wine cellar below the restaurant. It has its own bar, a long oak table and a screen for presentations, and is ideal for birthdays, family celebrations and business dinners.</p>
+        <ul class="policy">
+          <li><strong>Capacity:</strong> up to 16 guests seated at one table, or 25 for a standing drinks reception.</li>
+          <li><strong>Menus:</strong> sharing feasts or set menus from £45 per person (three courses) or £55 per person (three courses with a glass of English sparkling wine on arrival). Your menu needs to be chosen 7 days before.</li>
+          <li><strong>Minimum spend</strong> on food and drink: £600 Sunday to Thursday, £900 Friday and Saturday evening, £400 at lunch.</li>
+          <li><strong>Deposit:</strong> £200 to confirm, refundable with 14 days' notice.</li>
+          <li><strong>Access:</strong> the Cellar Room is down a flight of 14 stairs and has no lift. For guests who cannot use stairs we can reserve a semi-private area in the main dining room for up to 12.</li>
+          <li><strong>Exclusive hire</strong> of the whole restaurant: up to 70 seated or 120 standing. Price on request.</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem">Enquire about an event</h3>
+        <p>Our events manager, Clementine Roux, replies to every enquiry within one working day. Give our AI host your date, number of guests and occasion and Clementine will call you back.</p>
+        <p>Phone <a href="tel:+441632960123"><strong>01632 960 123</strong></a><br>Email <a href="mailto:events@unrealrestaurant.example">events@unrealrestaurant.example</a></p>
+        <p style="margin-bottom:0">Christmas parties: the Cellar Room is already fully booked on Fridays and Saturdays in December. Weekday dates are still available.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="allergens">
+  <div class="wrap">
+    <div class="kicker">Allergens and dietary needs</div>
+    <h2>Allergen information</h2>
+    <p class="intro">We handle all 14 major allergens in our kitchen. Please tell us about any allergy or intolerance when you book and tell your server when you arrive, every time. Our AI host will note allergies on your booking and pass them to the kitchen, but cannot advise on whether a dish is safe for you. Our chefs will talk you through the options on the day, or call the restaurant to speak to the team.</p>
+    <div class="allergen-wrap">
+      <table class="allergens">
+        <thead>
+          <tr><th>Dish</th><th>Celery</th><th>Gluten</th><th>Crusta&shy;ceans</th><th>Eggs</th><th>Fish</th><th>Lupin</th><th>Milk</th><th>Molluscs</th><th>Mustard</th><th>Tree nuts</th><th>Peanuts</th><th>Sesame</th><th>Soya</th><th>Sul&shy;phites</th></tr>
+        </thead>
+        <tbody>
+          <tr class="grp"><td colspan="15">Starters</td></tr>
+          <tr><td>Roast squash soup</td><td class="y">✓</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Cured chalk-stream trout</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Crispy pig's cheek</td><td class="y">✓</td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Burrata</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Charred hispi cabbage</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td class="y">✓</td><td></td></tr>
+          <tr><td>Cornish mussels</td><td class="y">✓</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+          <tr class="grp"><td colspan="15">Mains</td></tr>
+          <tr><td>28-day aged sirloin</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+          <tr><td>Pan-roasted hake</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+          <tr><td>Roast chicken supreme</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+          <tr><td>Slow-cooked lamb shoulder</td><td class="y">✓</td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+          <tr><td>Wild mushroom &amp; chestnut pie</td><td class="y">✓</td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Spiced aubergine &amp; chickpeas</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td></tr>
+          <tr><td>The Unreal burger</td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td class="y">✓</td></tr>
+          <tr class="grp"><td colspan="15">Desserts</td></tr>
+          <tr><td>Sticky toffee pudding</td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Dark chocolate tart</td><td></td><td class="y">✓</td><td></td><td class="y">✓</td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td></tr>
+          <tr><td>Lemon posset</td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Blood orange sorbet</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>British cheeses</td><td class="y">✓</td><td class="y">✓</td><td></td><td></td><td></td><td></td><td class="y">✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="y">✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g3" style="margin-top:24px">
+      <div class="card"><h3>Gluten-free</h3><p>Dishes marked GF are made without gluten-containing ingredients. Our chips are cooked in a dedicated fryer. Gluten-free bread is available on request, and a gluten-free Sunday roast with 24 hours' notice.</p></div>
+      <div class="card"><h3>Vegan and vegetarian</h3><p>There is at least one vegan starter, main and dessert on every menu. Ask for our full vegan menu, which has 4 extra dishes, including a vegan Sunday roast.</p></div>
+      <div class="card"><h3>Nuts and peanuts</h3><p>We do not use peanuts in any dish. Tree nuts are used in the burrata, nut roast and some desserts. As all dishes are made in one kitchen, we cannot guarantee any dish is free from traces of allergens.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap team">
+    <div class="kicker">About us</div>
+    <h2>Friendly faces, fictional names</h2>
+    <p class="intro">Unreal Restaurant opened in 2019 in a former Victorian bakery. We buy from farms within 40 miles of Fableton, our fish comes from day boats on the south coast, and our bread is baked here every morning.</p>
+    <div class="grid g3">
+      <div class="card"><div class="avatar" style="background:#2f4a3a">BT</div><h3>Basil Thyme</h3><p class="role">Chef Patron</p><p>Basil founded Unreal Restaurant after ten years cooking in London. He writes the menus and runs the pass most evenings.</p></div>
+      <div class="card"><div class="avatar" style="background:#8c2f39">JO</div><h3>Juniper Oakes</h3><p class="role">General Manager</p><p>Juniper looks after the dining room, the wine list and any feedback about your visit.</p></div>
+      <div class="card"><div class="avatar" style="background:#c79a4b">CR</div><h3>Clementine Roux</h3><p class="role">Events Manager</p><p>Clementine plans private dining, group bookings, Christmas parties and exclusive hire.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="visit">
+  <div class="wrap">
+    <div class="kicker">Find us</div>
+    <h2>Getting here</h2>
+    <div class="grid g3">
+      <div class="card"><h3>Address</h3><p>Unreal Restaurant<br>27 Daydream Street<br>Fableton<br>FB2 7UR</p><p>Phone: <a href="tel:+441632960123">01632 960 123</a><br>Email: <a href="mailto:hello@unrealrestaurant.example">hello@unrealrestaurant.example</a></p></div>
+      <div class="card"><h3>Parking and transport</h3><p>We have no car park of our own. <strong>Daydream Street car park</strong> (pay and display) is a 2-minute walk, and is free after 6:00pm and all day on Sunday. Two disabled bays are right outside the restaurant.</p><p>Fableton station is a 5-minute walk. Buses 7 and 21 stop on Market Square. Taxis: Fableton Cars, 01632 960 456.</p></div>
+      <div class="card"><h3>Accessibility</h3><p>Step-free entrance, bar and main dining room, with an accessible toilet on the ground floor. The Cellar Room is down stairs only. Large-print menus available. Assistance dogs welcome everywhere; other dogs are welcome in the bar and on the terrace.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">Questions</div>
+    <h2>Frequently asked questions</h2>
+    <details><summary>Are you open on Mondays?</summary><p>No. We are closed on Mondays, except bank holiday Mondays when we open from 12:00 to 5:00pm for Sunday lunch.</p></details>
+    <details><summary>What time is the last booking?</summary><p>2:00pm at lunch, 9:00pm Tuesday to Thursday, 9:30pm Friday and Saturday, and 5:00pm on Sunday.</p></details>
+    <details><summary>How far ahead can I book?</summary><p>Up to 90 days ahead, online, by phone or with our AI host, which answers 24 hours a day.</p></details>
+    <details><summary>Can I book for a large group?</summary><p>Our AI host and website can book up to 6 guests. For 7 to 12 guests our team will call you back within one working day to arrange the booking and a £10 per person deposit. For 13 or more, ask about the Cellar Room or exclusive hire.</p></details>
+    <details><summary>Is there a charge if I cancel?</summary><p>No, if you cancel at least 24 hours before. For Friday and Saturday dinner and tables of 5 or more, late cancellations and no-shows are charged £20 per person.</p></details>
+    <details><summary>How long can we keep the table?</summary><p>2 hours for tables of 1 to 4, and 2 hours 30 minutes for 5 or more. On Sundays all tables have 2 hours. If the table isn't needed after you, you're welcome to stay.</p></details>
+    <details><summary>Do you have vegan and gluten-free options?</summary><p>Yes. Every menu has vegan and gluten-free dishes, and we have a separate vegan menu. Gluten-free Sunday roast needs 24 hours' notice.</p></details>
+    <details><summary>Can you tell me if a dish is safe for my allergy?</summary><p>Please speak to our team: call 01632 960 123 during opening hours or tell your server. Our allergen table lists the 14 major allergens in each dish, and our AI host will add your allergy to your booking, but it can't advise whether a dish is safe for you.</p></details>
+    <details><summary>Are children welcome?</summary><p>Yes, at every service. We have a children's menu for under 12s at £12, 4 highchairs and baby changing. Please mention a highchair when you book.</p></details>
+    <details><summary>Can I bring a birthday cake?</summary><p>Yes. We charge £2.50 per person for cakeage, which includes plating and candles. Let us know when you book and we'll keep it in the fridge.</p></details>
+    <details><summary>Can I bring my own wine?</summary><p>On Tuesdays only, with £20 corkage per bottle and up to 2 bottles per table.</p></details>
+    <details><summary>Is there a dress code?</summary><p>No, come as you are. Smart casual is typical in the evening.</p></details>
+    <details><summary>Are dogs allowed?</summary><p>Dogs are welcome in the bar and on the terrace, but not in the main dining room. Assistance dogs are welcome everywhere.</p></details>
+    <details><summary>Do you sell gift vouchers?</summary><p>Yes, for any amount from £25, valid for 12 months. Buy them online or at the restaurant. They can be used for food, drink and service.</p></details>
+    <details><summary>Do you do takeaway or delivery?</summary><p>No, we are dine-in only. Our Sunday roast cannot be ordered for takeaway.</p></details>
+    <details><summary>Is the service charge included?</summary><p>A discretionary 12.5% service charge is added to every bill, and all of it goes to the team. You can ask for it to be removed.</p></details>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="book">
+      <div>
+        <h2>Book a table</h2>
+        <p>Call any time, day or night. Our AI host can book, move or cancel a table for up to 6 guests, add you to the waiting list, answer questions about the menu and opening hours, and take details for group and private dining enquiries. Our team answers the phone during opening hours.</p>
+      </div>
+      <div>
+        <a class="btn" href="tel:+441632960123">Call 01632 960 123</a>
+        <p style="margin-top:14px">Bookings for 1 to 6 guests, up to 90 days ahead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>Unreal Restaurant</h3><p>27 Daydream Street, Fableton, FB2 7UR<br>01632 960 123<br>hello@unrealrestaurant.example</p></div>
+      <div><h3>Opening hours</h3><p>Mon closed<br>Tue to Thu 12:00 to 2:30pm, 5:30 to 10:00pm<br>Fri and Sat 12:00 to 2:30pm, 5:30 to 10:30pm<br>Sun 12:00 to 6:00pm</p></div>
+      <div><h3>Private dining</h3><p>The Cellar Room, up to 16 seated<br>events@unrealrestaurant.example</p></div>
+    </div>
+    <div class="fine">Unreal Restaurant is fictional. The restaurant, people, address, phone numbers (Ofcom drama numbers) and emails are made up for demonstration only. Built by <a href="https://talkcx.co.uk">TalkCX</a> to showcase an AI host for restaurants powered by PolyAI.</div>
+  </div>
+</footer>
+
+</body>
+</html>
