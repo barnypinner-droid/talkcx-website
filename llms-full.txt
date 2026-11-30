@@ -1052,76 +1052,64 @@ No. All prices exclude VAT.
 
  Book a call
 
-## Blog: Do you need a new CCaaS platform before adding Contact Centre AI?
-https://talkcx.co.uk/blog/ccaas-before-contact-centre-ai.html (2026-11-30)
+## Blog: Why most Contact Centre AI pilots stall, and how to make yours stick
+https://talkcx.co.uk/blog/why-ai-voice-agent-pilots-stall.html (2026-11-30)
 
-A question I hear a lot from small UK contact centres: "Our phone system is getting on a bit. Do we have to replace it before we can use Contact Centre AI?" Usually the honest answer is no, not straight away. But there are a few cases where upgrading first is the right call, and it's worth knowing which one you're in before you spend money on either.
+Lots of contact centres have tried Contact Centre AI by now. Far fewer are still using it six months later. The demo went well, the pilot went live on a few calls, and then it quietly stopped growing. Nobody switched it off. It just never became part of how the team works.
 
-### What Contact Centre AI actually needs from your phone system
+ Having seen a fair few of these, the reasons are rarely the technology. Here are the five I see most, and what the teams that get it right do instead.
 
- An AI voice agent sits in front of, or alongside, your team. For it to work well, your telephony needs to do three things:
+### 1. The pilot picked the wrong calls
 
-- Send calls to it. Most setups do this by forwarding a number, or a menu option, to the AI agent over SIP or a standard phone line.
+ Teams often start with the calls that annoy them most. Those are usually the messy ones: complaints, unusual requests, anything that needs judgement. An AI voice agent struggles there, the results look poor, and confidence drops.
 
-- Take calls back from it. When the caller needs a person, the AI agent has to transfer them to the right queue or extension, ideally with the details it has already collected.
+ What works: start with calls that are high volume, follow a pattern and can be finished end to end. Order status, appointment changes, opening hours, taking a message out of hours. Win there first, then widen.
 
-- Let it reach your other systems. To book, check an order or update a record, the AI agent connects to your CRM, booking or order system. That link usually has nothing to do with your phone system at all.
+### 2. Nobody owns it after go-live
 
- If your current system can forward calls and accept transfers back, you can usually start with AI call answering on top of what you have.
+ The project team builds it, launches it and moves on. Six weeks later prices change, a new service launches, the opening hours move for Christmas, and the AI agent is still giving last month's answers. Callers notice before anyone in the building does.
 
-### When you can keep your current system
+ What works: name one person in the contact centre who owns the AI agent like they'd own a team member. They review its calls every week, update what it knows and decide what it handles next.
 
-- It's reliable, your team knows it, and the contract still has a while to run.
+### 3. It can talk but it can't do anything
 
-- You can route a number or a menu option to an outside destination.
+ An AI call centre agent that only answers questions saves a bit of time. One that can book, rebook, check an order or update a record takes whole calls away from your queue. Pilots that never connect to the CRM or booking system tend to hit a ceiling quickly.
 
-- Transfers into your queues work, even if the caller's details have to be passed across in a simple way to begin with.
+ What works: plan at least one real integration into the pilot, even a simple one. That's where the value shows up.
 
-- You're starting with one or two call types, such as out-of-hours calls or "where's my order?", rather than everything at once.
+### 4. The handover lets callers down
 
- In that case, starting with an AI voice agent is often the lower-risk move. You learn what callers ask, what the AI handles well and where it needs a person, without ripping out the system your team relies on every day.
+ The moment a caller needs a person is the moment they judge the whole experience. If they're dropped into a long queue and asked to repeat everything, they'll remember the AI as the problem, even if it did its part well.
 
-### When it's worth upgrading to CCaaS first
+ What works: make the handover fast and pass across what the caller has already said. Your agents should pick up knowing who's calling and why.
 
-- You can't route calls flexibly. Some older on-premise systems make it hard or expensive to send calls anywhere new.
+### 5. Success was never defined
 
-- Handovers lose everything. If every transfer drops the caller into a generic queue with no context, your team will spend the first minute of every call starting again.
+ "Let's see how it goes" isn't a goal. Without a few agreed numbers, a pilot can't prove itself, and when budgets get tight it's the first thing questioned.
 
-- You have no useful reporting. Without call volumes by hour, abandon rates and reasons for calling, it's hard to know where AI would help, or to prove that it has.
+ What works: agree two or three measures before you start. Calls fully handled by the AI, abandoned calls at peak, time your team gets back, and how callers rate it. Look at them every month, alongside the calls the AI couldn't handle and why.
 
-- Your contract is ending anyway. If you're reviewing your phone system in the next six to twelve months, it makes sense to choose a CCaaS platform with AI in mind rather than bolt it on later.
+### The teams that make it stick
 
-### Doing both at once
-
- Some teams decide to move to a cloud contact centre and add AI in the same project. It can work, but it's a lot of change for a small team at once. If you go this way, move the telephony first, let it settle for a few weeks, then switch on the AI agent for a small set of calls. Two smaller changes are easier to get right than one big one.
-
-### A simple way to decide
-
-- Write down the two or three call types you'd most like AI to handle.
-
-- Check whether your current system can route those calls to an outside number and take them back.
-
-- Look at when your phone system contract ends.
-
- If routing works and the contract has time left, start with AI. If routing is painful or the contract is up soon, look at CCaaS options first, with your AI plans as part of the brief.
+ They treat Contact Centre AI as a new member of the team, not a piece of software you install and forget. It gets a clear job, a manager, regular reviews and a growing list of responsibilities as it proves itself. A good AI voice agent helps with this too, by flagging the questions it couldn't answer so you know exactly what to fix next.
 
 ### Where we can help
 
- Because we work with a wide range of technology partners, we're not tied to one phone system or one AI vendor. We can look at what you have today and tell you honestly whether to keep it, upgrade it or start with AI on top. Have a look at our services or get in touch.
+ If you've got a pilot that's stalled, or you're about to start one and want to avoid these traps, have a look at our services or get in touch. We'll give you an honest view of what's worth fixing and what isn't.
 
 ### FAQ
 
-### Can an AI voice agent work with an on-premise phone system?
+### How long should a Contact Centre AI pilot run?
 
- Often, yes. If the system can forward calls to an outside number or SIP address and accept transfers back, an AI voice agent can usually sit in front of it.
+ Long enough to see real call patterns, including a busy period. For most small contact centres that's a couple of months, with a review every few weeks.
 
-### What is CCaaS?
+### Which calls should an AI voice agent handle first?
 
- Contact Centre as a Service: a cloud-based contact centre platform that handles call routing, queues, reporting and often other channels, paid for by subscription rather than hardware.
+ High-volume, predictable calls that can be completed end to end, such as order status, appointment changes or out-of-hours messages. Keep complaints and complex cases with your people.
 
-### Does Contact Centre AI need my CRM as well?
+### Who should manage the AI agent day to day?
 
- Only if you want it to complete tasks, such as booking an appointment or checking an order. For answering common questions and taking messages, it can start without one.
+ Someone in the contact centre, not just IT. A team leader or quality lead who knows the calls is usually the best fit.
 
 ## Blog: Christmas peak: how Contact Centre AI covers the calls you can't staff
 https://talkcx.co.uk/blog/christmas-peak-contact-centre-ai.html (2026-11-26)
