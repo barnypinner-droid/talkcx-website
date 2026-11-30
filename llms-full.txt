@@ -1052,64 +1052,60 @@ No. All prices exclude VAT.
 
  Book a call
 
-## Blog: Why most Contact Centre AI pilots stall, and how to make yours stick
-https://talkcx.co.uk/blog/why-ai-voice-agent-pilots-stall.html (2026-11-30)
+## Blog: Top tips for deploying voice AI in your contact centre
+https://talkcx.co.uk/blog/top-tips-deploying-voice-ai.html (2026-11-30)
 
-Lots of contact centres have tried Contact Centre AI by now. Far fewer are still using it six months later. The demo went well, the pilot went live on a few calls, and then it quietly stopped growing. Nobody switched it off. It just never became part of how the team works.
+Deploying voice AI in a contact centre is easier than most people expect, and the results can be great. The teams that get the most from it tend to do a few simple things well. Here are my top tips for getting an AI voice agent live and making it a real part of your Contact Centre AI setup.
 
- Having seen a fair few of these, the reasons are rarely the technology. Here are the five I see most, and what the teams that get it right do instead.
+### 1. Start with the calls that suit AI best
 
-### 1. The pilot picked the wrong calls
+ Pick calls that are high volume, follow a pattern and can be finished end to end. Order status, appointment changes, opening hours, taking messages out of hours. These give you quick wins, happy callers and a team that can see the benefit from week one. Then widen from there.
 
- Teams often start with the calls that annoy them most. Those are usually the messy ones: complaints, unusual requests, anything that needs judgement. An AI voice agent struggles there, the results look poor, and confidence drops.
+### 2. Give it an owner in the contact centre
 
- What works: start with calls that are high volume, follow a pattern and can be finished end to end. Order status, appointment changes, opening hours, taking a message out of hours. Win there first, then widen.
+ The best deployments have one person who looks after the AI agent like a member of the team. Usually a team leader or quality lead who knows the calls. They listen to a sample of calls each week, keep its knowledge up to date when prices, hours or services change, and decide what it takes on next.
 
-### 2. Nobody owns it after go-live
+### 3. Connect it to your systems early
 
- The project team builds it, launches it and moves on. Six weeks later prices change, a new service launches, the opening hours move for Christmas, and the AI agent is still giving last month's answers. Callers notice before anyone in the building does.
+ An AI voice agent that can book, rebook, check an order or update a record takes whole calls off your queue. Plan at least one integration, such as your CRM or booking system, into the first phase. That's where callers feel the difference and your team gets real time back.
 
- What works: name one person in the contact centre who owns the AI agent like they'd own a team member. They review its calls every week, update what it knows and decide what it handles next.
+### 4. Make the handover brilliant
 
-### 3. It can talk but it can't do anything
+ Some callers will always need a person, and that's fine. Make the transfer quick and pass across what the caller has already said, so your agent picks up knowing who's calling and why. A smooth handover makes the whole experience feel joined up.
 
- An AI call centre agent that only answers questions saves a bit of time. One that can book, rebook, check an order or update a record takes whole calls away from your queue. Pilots that never connect to the CRM or booking system tend to hit a ceiling quickly.
+### 5. Write it like your best agent talks
 
- What works: plan at least one real integration into the pilot, even a simple one. That's where the value shows up.
+ Give the AI agent your tone of voice: the greeting, the phrases your team uses, how it confirms details. Callers respond well to an agent that sounds natural, gets to the point and is open about being AI.
 
-### 4. The handover lets callers down
+### 6. Test with real calls before you go wide
 
- The moment a caller needs a person is the moment they judge the whole experience. If they're dropped into a long queue and asked to repeat everything, they'll remember the AI as the problem, even if it did its part well.
+ Try it on your hardest everyday calls: interruptions, accents, bad lines, people who change their mind. Then go live on a small share of calls, listen closely, adjust and grow. A few weeks of this pays off for years.
 
- What works: make the handover fast and pass across what the caller has already said. Your agents should pick up knowing who's calling and why.
+### 7. Agree what success looks like
 
-### 5. Success was never defined
+ Pick two or three measures before launch. Calls fully handled by the AI, abandoned calls at busy times, time your team gets back and how callers rate it. Review them every month so you can show the value clearly.
 
- "Let's see how it goes" isn't a goal. Without a few agreed numbers, a pilot can't prove itself, and when budgets get tight it's the first thing questioned.
+### 8. Let it tell you what to improve
 
- What works: agree two or three measures before you start. Calls fully handled by the AI, abandoned calls at peak, time your team gets back, and how callers rate it. Look at them every month, alongside the calls the AI couldn't handle and why.
+ A good AI call centre agent flags the questions it couldn't answer and the gaps in its knowledge. Use that list every month. It's the quickest way to make the agent better and to spot new call types it could take on.
 
-### The teams that make it stick
+### Getting started
 
- They treat Contact Centre AI as a new member of the team, not a piece of software you install and forget. It gets a clear job, a manager, regular reviews and a growing list of responsibilities as it proves itself. A good AI voice agent helps with this too, by flagging the questions it couldn't answer so you know exactly what to fix next.
-
-### Where we can help
-
- If you've got a pilot that's stalled, or you're about to start one and want to avoid these traps, have a look at our services or get in touch. We'll give you an honest view of what's worth fixing and what isn't.
+ If you're planning your first voice AI deployment, or want to get more from one you already have, have a look at our services or get in touch. We'll help you pick the right starting point and get it live properly.
 
 ### FAQ
 
-### How long should a Contact Centre AI pilot run?
+### How long does it take to deploy voice AI?
 
- Long enough to see real call patterns, including a busy period. For most small contact centres that's a couple of months, with a review every few weeks.
+ It depends on how many call types you start with and which systems it connects to. Plan for weeks rather than days, including time to test with real callers.
 
 ### Which calls should an AI voice agent handle first?
 
- High-volume, predictable calls that can be completed end to end, such as order status, appointment changes or out-of-hours messages. Keep complaints and complex cases with your people.
+ High-volume, predictable calls that can be completed end to end, such as order status, appointment changes or out-of-hours messages.
 
 ### Who should manage the AI agent day to day?
 
- Someone in the contact centre, not just IT. A team leader or quality lead who knows the calls is usually the best fit.
+ Someone in the contact centre who knows the calls, such as a team leader or quality lead, supported by IT for integrations.
 
 ## Blog: Christmas peak: how Contact Centre AI covers the calls you can't staff
 https://talkcx.co.uk/blog/christmas-peak-contact-centre-ai.html (2026-11-26)
