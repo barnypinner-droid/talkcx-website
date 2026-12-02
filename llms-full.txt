@@ -229,11 +229,11 @@ Pricing
 
 ### Contact Centre AI services
 
- From the first readiness assessment to go-live and beyond. Add any of these to a plan, or book them on their own. Consultancy is £1,100 a day, with a fixed price agreed before we start. Click a service to see what's included.
+ From the first readiness assessment to go-live and beyond. Add any of these to a plan, or book them on their own. Click a service to see what's included.
 
 ### AI Readiness Assessment
 
- From £5,500
+ Know where AI fits
  Current-state review, use-case shortlist and a business case for Contact Centre AI and CCaaS investment.
 
  5 TO 10 DAYS
@@ -241,7 +241,7 @@ Pricing
 
 ### Vendor Selection and RFP
 
- From £16,500
+ Choose the right platform
  Requirements, shortlist, demos, scoring and negotiation support across the CCaaS and conversational AI market.
 
  15 TO 30 DAYS
@@ -249,7 +249,7 @@ Pricing
 
 ### Conversational AI Design
 
- From £11,000
+ Design calls that work
  Call-flow and intent design, containment targets, and clean handoff from AI to human agents.
 
  10 TO 20 DAYS
@@ -257,7 +257,7 @@ Pricing
 
 ### Deployment Assurance
 
- From £2,200 a month
+ Go live on time
  Client-side oversight of your chosen vendor's rollout and go-live, keeping delivery honest and on track.
 
  RETAINED, 2 TO 4 DAYS A MONTH
@@ -265,7 +265,7 @@ Pricing
 
 ### PolyAI Reseller and Delivery
 
- Included in your plan
+ Buy PolyAI through us
  As an official PolyAI reseller partner, we scope, quote and help deliver PolyAI voice AI deployments directly.
 
  USUALLY WEEKS, NOT MONTHS
@@ -273,13 +273,13 @@ Pricing
 
 ### Ongoing Support and Growth
 
- From £1,100 a month
+ Grow after go-live
  Retained support after go-live, plus scoped packages to add new use cases, channels and markets.
 
  RETAINED, MONTHLY
  Find out more →
 
- Every engagement starts with a fixed-price assessment, so you know exactly what you're buying before any larger commitment. Prices exclude VAT.
+ Every engagement is scoped with you before we start, so you know exactly what you're getting. Book a call to talk through which services fit.
 
  Pricing questions
 
