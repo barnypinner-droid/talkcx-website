@@ -186,6 +186,163 @@
     </a>
   </section>
 
+  <!-- Example calls -->
+  <section class="container demo-calls" id="example-calls" aria-labelledby="example-calls-title">
+    <div class="section-head reveal">
+      <span class="eyebrow blue">See it in action</span>
+      <h2 id="example-calls-title">One AI agent, <span class="gradient-text">three kinds of call</span></h2>
+      <p>Watch a TalkCX voice AI agent check who's calling, answer from your systems and update records, with no one waiting in a queue.</p>
+    </div>
+
+    <div class="demo-tabs" role="tablist" aria-label="Example calls">
+      <button class="demo-tab" role="tab" id="tab-cc" aria-controls="demo-cc" aria-selected="true">
+        <span class="demo-tab-title">Contact centre</span>
+        <span class="demo-tab-sub">ID&amp;V, account question, change of address</span>
+      </button>
+      <button class="demo-tab" role="tab" id="tab-dental" aria-controls="demo-dental" aria-selected="false" tabindex="-1">
+        <span class="demo-tab-title">Dental practice</span>
+        <span class="demo-tab-sub">Out-of-hours emergency booking</span>
+      </button>
+      <button class="demo-tab" role="tab" id="tab-restaurant" aria-controls="demo-restaurant" aria-selected="false" tabindex="-1">
+        <span class="demo-tab-title">London restaurant</span>
+        <span class="demo-tab-sub">Table booking and nearest tube</span>
+      </button>
+    </div>
+
+    <!-- Contact centre -->
+    <div class="demo-panel" id="demo-cc" role="tabpanel" aria-labelledby="tab-cc">
+      <div class="call-card">
+        <div class="call-head">
+          <span class="call-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg></span>
+          <div>
+            <p class="call-name">Unreal Building Society</p>
+            <p class="call-meta">Example call · 11:06am</p>
+          </div>
+          <span class="call-status"><span class="call-dot"></span><span class="call-status-text">Call transcript</span></span>
+        </div>
+        <div class="call-wave" aria-hidden="true"></div>
+        <div class="call-legend" aria-hidden="true"><span class="lg-caller">Caller</span><span class="lg-agent">TalkCX agent</span></div>
+        <ol class="call-transcript" aria-label="Call transcript">
+          <li class="msg agent">Good morning, Unreal Building Society. I'm the society's AI assistant. How can I help today?</li>
+          <li class="msg caller">Hi, I want to check when my next mortgage payment goes out. And I need to change my address.</li>
+          <li class="msg agent">I can help with both. First I need to check it's you. Can I take your full name and date of birth, please?</li>
+          <li class="msg caller">Sarah Mitchell, 14th of March 1986.</li>
+          <li class="msg agent">Thanks, Sarah. And the postcode we have on your account?</li>
+          <li class="msg caller">SE15 4QT.</li>
+          <li class="msg agent">Lastly, the second and fifth characters of your security passcode?</li>
+          <li class="msg caller" data-done="1">R and 7.</li>
+          <li class="msg agent" data-done="2">Thank you, you're verified. Your next mortgage payment is £1,184.20, and it goes out by direct debit on the 15th of December.</li>
+          <li class="msg caller">Great. We're moving on the 20th. The new address is 8 Harbour Lane, Whitstable, CT5 1AB.</li>
+          <li class="msg agent">Let me read that back: 8 Harbour Lane, Whitstable, CT5 1AB, from the 20th of December. Is that right?</li>
+          <li class="msg caller" data-done="3">Yes, that's it.</li>
+          <li class="msg agent" data-done="4,5">Done. I've updated your address from the 20th, and we'll write to your old and new address to confirm the change. Is there anything else?</li>
+          <li class="msg caller">No, that's everything. Thanks!</li>
+          <li class="msg agent" data-done="6">You're welcome, Sarah. Good luck with the move.</li>
+        </ol>
+        <p class="call-foot">Transcript · <span class="call-foot-state">example</span></p>
+      </div>
+      <div class="call-outcome">
+        <h3>What the agent did</h3>
+        <ol class="outcome-list">
+          <li data-step="1"><span class="tick" aria-hidden="true"></span><div><strong>Verified the caller (ID&amp;V)</strong><span>Name, date of birth, postcode and two passcode characters checked against the account</span></div></li>
+          <li data-step="2"><span class="tick" aria-hidden="true"></span><div><strong>Answered the account question</strong><span>Read the next payment from the mortgage system, only after ID&amp;V passed</span></div></li>
+          <li data-step="3"><span class="tick" aria-hidden="true"></span><div><strong>Read the new address back</strong><span>Confirmed with the caller before changing anything</span></div></li>
+          <li data-step="4"><span class="tick" aria-hidden="true"></span><div><strong>Updated the address in the CRM</strong><span>Effective from 20 December</span></div></li>
+          <li data-step="5"><span class="tick" aria-hidden="true"></span><div><strong>Triggered the fraud-safe letters</strong><span>Confirmation to the old and new address</span></div></li>
+          <li data-step="6"><span class="tick" aria-hidden="true"></span><div><strong>Logged a call summary</strong><span>Resolved end to end, no handover to an adviser needed</span></div></li>
+        </ol>
+        <p class="outcome-note">Failed checks, complaints and vulnerable callers go straight to your team, with the caller's details and a summary.</p>
+        <button type="button" class="btn btn-ghost demo-replay">Replay call</button>
+      </div>
+    </div>
+
+    <!-- Dental -->
+    <div class="demo-panel" id="demo-dental" role="tabpanel" aria-labelledby="tab-dental" hidden>
+      <div class="call-card">
+        <div class="call-head">
+          <span class="call-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg></span>
+          <div>
+            <p class="call-name">Unreal Dentist</p>
+            <p class="call-meta">Example call · 7:42pm, after closing</p>
+          </div>
+          <span class="call-status"><span class="call-dot"></span><span class="call-status-text">Call transcript</span></span>
+        </div>
+        <div class="call-wave" aria-hidden="true"></div>
+        <div class="call-legend" aria-hidden="true"><span class="lg-caller">Caller</span><span class="lg-agent">TalkCX agent</span></div>
+        <ol class="call-transcript" aria-label="Call transcript">
+          <li class="msg agent">Good evening, Unreal Dentist. I'm the practice's AI assistant. How can I help?</li>
+          <li class="msg caller">Hi, I've chipped a tooth and it's a bit sore. Can someone see me tomorrow?</li>
+          <li class="msg agent">Sorry to hear that. We keep emergency slots free every day. Are you already a patient with us?</li>
+          <li class="msg caller">Yes. James Okafor, date of birth 2nd of July 1979.</li>
+          <li class="msg agent" data-done="1,2">Thanks, James, I've found you. I can do 8:30 tomorrow morning with Dr Canine, or 2:15 in the afternoon. Which suits you?</li>
+          <li class="msg caller">8:30, please. Before work.</li>
+          <li class="msg agent" data-done="3,4">You're booked for 8:30 tomorrow with Dr Canine. The emergency appointment is £95. If the pain gets worse tonight, call NHS 111.</li>
+          <li class="msg caller">Perfect, thank you.</li>
+          <li class="msg agent" data-done="5,6">I'll text you a confirmation now. See you in the morning, James.</li>
+        </ol>
+        <p class="call-foot">Transcript · <span class="call-foot-state">example</span></p>
+      </div>
+      <div class="call-outcome">
+        <h3>What the agent did</h3>
+        <ol class="outcome-list">
+          <li data-step="1"><span class="tick" aria-hidden="true"></span><div><strong>Found the patient record</strong><span>Matched on name and date of birth</span></div></li>
+          <li data-step="2"><span class="tick" aria-hidden="true"></span><div><strong>Checked the diary</strong><span>Offered two emergency slots for the next day</span></div></li>
+          <li data-step="3"><span class="tick" aria-hidden="true"></span><div><strong>Booked the appointment</strong><span>8:30am with Dr Canine, straight into the practice system</span></div></li>
+          <li data-step="4"><span class="tick" aria-hidden="true"></span><div><strong>Gave the fee and safety advice</strong><span>£95 emergency fee, NHS 111 if it gets worse</span></div></li>
+          <li data-step="5"><span class="tick" aria-hidden="true"></span><div><strong>Texted a confirmation</strong><span>To the mobile on the patient record</span></div></li>
+          <li data-step="6"><span class="tick" aria-hidden="true"></span><div><strong>Left a note for the morning team</strong><span>A call that would have gone to voicemail, booked</span></div></li>
+        </ol>
+        <p class="outcome-note">The AI never gives clinical advice. Anything urgent or unusual is passed to the practice team.</p>
+        <button type="button" class="btn btn-ghost demo-replay">Replay call</button>
+      </div>
+    </div>
+
+    <!-- Restaurant -->
+    <div class="demo-panel" id="demo-restaurant" role="tabpanel" aria-labelledby="tab-restaurant" hidden>
+      <div class="call-card">
+        <div class="call-head">
+          <span class="call-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg></span>
+          <div>
+            <p class="call-name">Unreal Restaurant Soho</p>
+            <p class="call-meta">Example call · 6:18pm, mid-service</p>
+          </div>
+          <span class="call-status"><span class="call-dot"></span><span class="call-status-text">Call transcript</span></span>
+        </div>
+        <div class="call-wave" aria-hidden="true"></div>
+        <div class="call-legend" aria-hidden="true"><span class="lg-caller">Caller</span><span class="lg-agent">TalkCX agent</span></div>
+        <ol class="call-transcript" aria-label="Call transcript">
+          <li class="msg agent">Hello, Unreal Restaurant Soho. I'm the restaurant's AI host. How can I help?</li>
+          <li class="msg caller">Hi, can I book a table for four this Saturday, around half seven?</li>
+          <li class="msg agent" data-done="1">Let me check. Yes, I have 7:30 on Saturday for four. Can I take a name and a mobile number?</li>
+          <li class="msg caller">Priya Shah, 07700 900412.</li>
+          <li class="msg agent">Thanks, Priya. Any allergies or a special occasion I should note?</li>
+          <li class="msg caller">It's my mum's birthday, and one of us is vegan.</li>
+          <li class="msg agent" data-done="2">Lovely, I'll add both. So that's four people, Saturday at 7:30, under Priya Shah. Shall I confirm it?</li>
+          <li class="msg caller">Yes, please. Oh, and what's the nearest tube?</li>
+          <li class="msg agent" data-done="3,4,5">You're booked. Tottenham Court Road is the nearest, about a five-minute walk. We're at 12 Imaginary Street, W1D 1AA.</li>
+          <li class="msg caller">Brilliant, thanks.</li>
+          <li class="msg agent" data-done="6">I'll text you the confirmation with directions now. See you on Saturday!</li>
+        </ol>
+        <p class="call-foot">Transcript · <span class="call-foot-state">example</span></p>
+      </div>
+      <div class="call-outcome">
+        <h3>What the agent did</h3>
+        <ol class="outcome-list">
+          <li data-step="1"><span class="tick" aria-hidden="true"></span><div><strong>Checked live availability</strong><span>Understood "half seven" and found 7:30pm for four</span></div></li>
+          <li data-step="2"><span class="tick" aria-hidden="true"></span><div><strong>Read the booking back</strong><span>Party size, day, time and name confirmed before booking</span></div></li>
+          <li data-step="3"><span class="tick" aria-hidden="true"></span><div><strong>Booked the table</strong><span>Straight into the restaurant's booking system</span></div></li>
+          <li data-step="4"><span class="tick" aria-hidden="true"></span><div><strong>Added notes for the team</strong><span>Birthday and one vegan guest flagged for front of house and the kitchen</span></div></li>
+          <li data-step="5"><span class="tick" aria-hidden="true"></span><div><strong>Answered the follow-up question</strong><span>Nearest tube station and the address</span></div></li>
+          <li data-step="6"><span class="tick" aria-hidden="true"></span><div><strong>Texted a confirmation</strong><span>With directions, while the team kept serving</span></div></li>
+        </ol>
+        <p class="outcome-note">Large groups, private dining and allergy questions are passed to the restaurant team.</p>
+        <button type="button" class="btn btn-ghost demo-replay">Replay call</button>
+      </div>
+    </div>
+
+    <p class="demo-footnote">Example calls with fictional businesses and callers. Want to hear one? Call our own AI agent on <a href="tel:+447882955913">+44 7882 955913</a> and book a call with TalkCX.</p>
+  </section>
+
   <!-- Stats -->
   <section class="container">
     <div class="section-head reveal">
@@ -245,6 +402,7 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/demo-calls.js" defer></script>
 <script>
 (function () {
   var realLogo = document.getElementById("hero-intro-logo");
