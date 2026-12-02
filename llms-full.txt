@@ -2,7 +2,7 @@
 
 > TalkCX is a vendor-neutral Contact Centre AI consultancy and an official PolyAI reseller partner. It helps UK contact centres, call centres and local businesses choose, deploy and run AI voice agents, AI receptionists and digital agents.
 
-TalkCX is built on 25+ years of contact centre experience across five industries, with experience from NiCE, Talkdesk, PolyAI, DigitalGenius and NewVoiceMedia, and clients across banking, travel, retail, telecoms and the public sector. It offers AI readiness assessments, CCaaS vendor selection and RFP support, conversational AI design, deployment assurance, PolyAI resale and delivery, and ongoing support (managed service). Consultancy is £1,100 a day, excluding VAT, with a fixed price agreed before work starts.
+TalkCX is built on 25+ years of contact centre experience across five industries, with experience from NiCE, Talkdesk, PolyAI, DigitalGenius and NewVoiceMedia, and clients across banking, travel, retail, telecoms and the public sector. It offers AI readiness assessments, CCaaS vendor selection and RFP support, conversational AI design, deployment assurance, PolyAI resale and delivery, and ongoing support (managed service).
 
 Plans are sold in tokens: 1 token = 30 seconds of AI voice or 1 digital conversation (website chat, WhatsApp or SMS). Local business plans are per site per month on 24-month contracts with free setup: Out of Hours £100 (800 tokens a month), In-House £200 (1,600) and Connected £250 (1,800, includes booking system integration). Plans for growing businesses and contact centres run for 3 years: Panther £625 a month (75,000 tokens a year), Jaguar £1,250 (150,000), Tiger £2,500 (300,000), Lion £5,000 (600,000); Enterprise from 1.2 million tokens a year on request. Pay as you go and extra usage is 10p a token (20p a voice minute, 10p a digital conversation). Prices exclude VAT.
 
@@ -339,10 +339,9 @@ Where to start
 
 - Recommended next step: pilot, RFP or not yet
 
-### Price and timescale
+### Timescale and fit
 
- From £5,500
- 5 to 10 days at £1,100 a day, fixed price agreed before we start. Prices exclude VAT.
+ Scoped with you before we start, so you know exactly what you're getting.
 
  Typical timescale: 5 to 10 days
 
@@ -413,10 +412,9 @@ Choose the right platform
 
 - Commercial and contract negotiation support
 
-### Price and timescale
+### Timescale and fit
 
- From £16,500
- 15 to 30 days at £1,100 a day, scoped after an initial call. Prices exclude VAT.
+ Scoped with you after an initial call.
 
  Typical timescale: 15 to 30 days
 
@@ -487,10 +485,9 @@ Design it properly
 
 - Test scripts for go-live
 
-### Price and timescale
+### Timescale and fit
 
- From £11,000
- 10 to 20 days at £1,100 a day, depending on the number of use cases. Prices exclude VAT.
+ Scoped around the number of use cases you want to automate.
 
  Typical timescale: 10 to 20 days
 
@@ -561,10 +558,9 @@ Keep delivery on track
 
 - Monthly status summary for your leadership
 
-### Price and timescale
+### Timescale and fit
 
- From £2,200 a month
- 2 to 4 days a month at £1,100 a day, for the length of the project. Prices exclude VAT.
+ Retained for the length of your project, usually 2 to 4 days a month.
 
  Typical timescale: Retained, 2 to 4 days a month
 
@@ -635,10 +631,9 @@ Official PolyAI partner
 
 - Support from a UK partner after launch
 
-### Price and timescale
+### Timescale and fit
 
- Included in your plan
- Setup is included in the local packages and in 3-year plans signed within 3 months of pay as you go. Prices exclude VAT.
+ Setup is included in the local packages and in 3-year plans signed within 3 months of pay as you go.
 
  Typical timescale: Agreed when we scope your agent
 
@@ -709,10 +704,9 @@ After go-live
 
 - Quarterly review with your leadership
 
-### Price and timescale
+### Timescale and fit
 
- From £1,100 a month
- From 1 day a month at £1,100 a day. New use cases are scoped separately. Prices exclude VAT.
+ Retained monthly, from 1 day a month. New use cases are scoped separately.
 
  Typical timescale: Retained, monthly
 
