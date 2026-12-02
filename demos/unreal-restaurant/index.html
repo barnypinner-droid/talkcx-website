@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unreal Restaurant | Seasonal British Kitchen &amp; Bar in Fableton (Demo)</title>
-<meta name="description" content="Unreal Restaurant is a fictional restaurant created by TalkCX to demonstrate an AI host that answers calls and takes table bookings. Menu, opening hours, booking policy, private dining, allergens and FAQs.">
+<title>Unreal Restaurant Soho | Modern British Kitchen &amp; Bar in London (Demo)</title>
+<meta name="description" content="Unreal Restaurant is a fictional group of five UK restaurants, led by Soho, created by TalkCX to demonstrate an AI host that answers calls and takes table bookings. Menu, opening hours, booking, private dining, allergens, locations and FAQs.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,29 +111,39 @@ footer h3{color:#fff;font-size:1rem}
 #poly-ai-chat{top:auto!important;left:auto!important;right:24px!important;bottom:24px!important}
 @media(max-height:680px){#poly-ai-chat{bottom:8px!important}}
 @media(max-width:480px){#poly-ai-chat{right:8px!important}}
+.logo{white-space:nowrap}.nav ul{gap:16px}.nav ul a,.btn{white-space:nowrap}
+@media(max-width:1180px){.nav ul{display:none}}
+.logo-site{font-family:"DM Sans",sans-serif;font-size:.8rem;font-weight:700;color:var(--wine);text-transform:uppercase;letter-spacing:.08em}
+.sites .site{position:relative}
+.sites .site.here{border:2px solid var(--wine)}
+.here-badge{position:absolute;top:18px;right:18px;background:var(--wine);color:#fff;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:3px 10px;border-radius:999px}
+.sites .site h3{padding-right:90px}
+.sites .hours{margin:10px 0 14px}
+.facts{margin:0;font-size:.93rem}
+.facts dt{font-weight:700;margin-top:8px}
+.facts dd{margin:0;color:var(--muted)}
 </style>
 <script src="../../assets/js/analytics.js" defer></script>
 </head>
 <body>
 
-<div class="demo-bar">Demo website. Unreal Restaurant is a fictional restaurant created by <a href="https://talkcx.co.uk">TalkCX</a> to show an AI host that answers the phone and takes table bookings. Try the chat in the bottom right corner.</div>
+<div class="demo-bar">Demo website. Unreal Restaurant is a fictional group of five restaurants created by <a href="https://talkcx.co.uk">TalkCX</a> to show an AI host that answers the phone and takes table bookings for every site. Try the chat in the bottom right corner.</div>
 
 <header>
   <nav class="nav" aria-label="Main">
     <a class="logo" href="#top">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#2f4a3a"/><path d="M14 9v9a3 3 0 0 0 2 2.8V31M12 9v6M16 9v6M26 31V9c-3 1-4 5-4 9 0 2 1 3 4 3" fill="none" stroke="#f0c98a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Unreal Restaurant
+      Unreal Restaurant <span class="logo-site">Soho</span>
     </a>
     <ul>
       <li><a href="#menus">Menus</a></li>
-      <li><a href="#hours">Hours</a></li>
-      <li><a href="#booking">Booking policy</a></li>
+      <li><a href="#booking">Booking</a></li>
       <li><a href="#private-dining">Private dining</a></li>
       <li><a href="#allergens">Allergens</a></li>
-      <li><a href="#visit">Find us</a></li>
+      <li><a href="#restaurants">Our restaurants</a></li>
       <li><a href="#faq">FAQs</a></li>
     </ul>
-    <a class="phone-link" href="tel:+441632960123">01632 960 123</a>
+    <a class="phone-link" href="tel:+442079460000">020 7946 0000</a>
     <a class="btn" href="#book">Book a table</a>
   </nav>
 </header>
@@ -143,30 +153,32 @@ footer h3{color:#fff;font-size:1rem}
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="kicker">Seasonal British kitchen &amp; bar in Fableton</div>
+      <div class="kicker">Modern British kitchen &amp; bar in Soho, London</div>
       <h1>Good food, made with what's in season</h1>
-      <p class="lead">Unreal Restaurant is an independent 70-cover restaurant on Daydream Street, cooking modern British dishes from local farms and the south coast. Lunch and dinner Tuesday to Saturday, and a proper Sunday roast.</p>
+      <p class="lead">Unreal Restaurant Soho is our flagship, at 12 Imaginary Street, a five-minute walk from Tottenham Court Road. We cook modern British food: seasonal small plates, steaks from the grill, fresh fish and a Sunday roast. We also have restaurants in <a href="#restaurants" style="color:#f0c98a">Manchester, Edinburgh, Bristol and Birmingham</a>.</p>
       <div class="ctas">
         <a class="btn" href="#book">Book a table</a>
         <a class="btn ghost" href="#menus">See the menus</a>
       </div>
       <ul class="badges">
-        <li>Bookings 7 days a week, 24 hours a day</li>
+        <li>Open 7 days a week</li>
+        <li>Bookings answered 24/7</li>
         <li>Vegan &amp; gluten-free options</li>
-        <li>Private dining for up to 16</li>
+        <li>Private dining for up to 20</li>
         <li>Children welcome</li>
-        <li>Step-free dining room</li>
+        <li>Step-free access</li>
       </ul>
     </div>
     <div class="hero-card" id="hours">
-      <h3>Opening hours</h3>
+      <h3>Soho opening hours</h3>
       <table class="hours">
-        <tr class="closed"><td>Monday</td><td>Closed</td></tr>
-        <tr><td>Tuesday to Thursday</td><td>12:00 to 2:30pm<br>5:30 to 10:00pm</td></tr>
-        <tr><td>Friday and Saturday</td><td>12:00 to 2:30pm<br>5:30 to 10:30pm</td></tr>
-        <tr><td>Sunday</td><td>12:00 to 6:00pm</td></tr>
+        <tr><td>Monday to Thursday</td><td>12:00 to 11:00pm</td></tr>
+        <tr><td>Friday</td><td>12:00 to midnight</td></tr>
+        <tr><td>Saturday</td><td>11:00am to midnight</td></tr>
+        <tr><td>Sunday</td><td>11:00am to 10:00pm</td></tr>
+        <tr class="closed"><td>25 and 26 December</td><td>Closed</td></tr>
       </table>
-      <p class="note">Last tables: 2:00pm at lunch, 9:00pm Tuesday to Thursday, 9:30pm Friday and Saturday, 5:00pm on Sunday. The bar stays open from 12:00 to 11:00pm Tuesday to Saturday with bar snacks between services. Bank holiday Mondays: open 12:00 to 5:00pm for Sunday lunch.</p>
+      <p class="note">Opening hours are different at each of our restaurants. See <a href="#restaurants">our restaurants</a> for Manchester, Edinburgh, Bristol and Birmingham.</p>
     </div>
   </div>
 </section>
@@ -175,7 +187,7 @@ footer h3{color:#fff;font-size:1rem}
   <div class="wrap">
     <div class="kicker">Menus</div>
     <h2>Our menus</h2>
-    <p class="intro">Menus change with the seasons and some dishes may sell out. Each dish lists the allergens it contains (see the <a href="#allergens">allergen key</a>). <span class="tag">V</span> vegetarian, <span class="tag vg">VG</span> vegan, <span class="tag gf">GF</span> made without gluten.</p>
+    <p class="intro">Our menu is modern British, with seasonal small plates, steaks from the grill, fresh fish and a Sunday roast. Starters are from £7, mains from £16 to £34 and desserts from £7. Menus change with the seasons and some dishes may sell out. Each dish lists the allergens it contains (see the <a href="#allergens">allergen key</a>). <span class="tag">V</span> vegetarian, <span class="tag vg">VE</span> vegan, <span class="tag gf">GF</span> made without gluten.</p>
     <div class="tabs">
       <a href="#a-la-carte">À la carte</a>
       <a href="#set-lunch">Set lunch</a>
@@ -187,89 +199,88 @@ footer h3{color:#fff;font-size:1rem}
 
     <div class="menu" id="a-la-carte">
       <h3>À la carte</h3>
-      <p class="sub">Lunch and dinner, Tuesday to Saturday.</p>
+      <p class="sub">Lunch and dinner, every day.</p>
       <div class="menu-cols">
         <div>
           <h4>Starters</h4>
-          <div class="dish"><span class="n">Roast squash soup <span class="tag vg">VG</span></span><span class="p">£8</span><span class="d">Sage oil, toasted seeds, sourdough</span><span class="a">Allergens: cereals containing gluten, celery</span></div>
+          <div class="dish"><span class="n">Roast squash soup <span class="tag vg">VE</span></span><span class="p">£7</span><span class="d">Sage oil, toasted seeds, sourdough</span><span class="a">Allergens: cereals containing gluten, celery</span></div>
           <div class="dish"><span class="n">Cured chalk-stream trout <span class="tag gf">GF</span></span><span class="p">£11</span><span class="d">Pickled cucumber, dill crème fraîche, horseradish</span><span class="a">Allergens: fish, milk, mustard</span></div>
           <div class="dish"><span class="n">Crispy pig's cheek</span><span class="p">£10</span><span class="d">Celeriac remoulade, apple, crackling crumb</span><span class="a">Allergens: cereals containing gluten, eggs, celery, mustard</span></div>
           <div class="dish"><span class="n">Burrata <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£11</span><span class="d">Blood orange, toasted hazelnuts, basil oil</span><span class="a">Allergens: milk, tree nuts (hazelnut)</span></div>
-          <div class="dish"><span class="n">Charred hispi cabbage <span class="tag vg">VG</span></span><span class="p">£9</span><span class="d">White miso butter, crispy shallots, sesame</span><span class="a">Allergens: soya, sesame, cereals containing gluten</span></div>
+          <div class="dish"><span class="n">Charred hispi cabbage <span class="tag vg">VE</span></span><span class="p">£9</span><span class="d">White miso butter, crispy shallots, sesame</span><span class="a">Allergens: soya, sesame, cereals containing gluten</span></div>
           <div class="dish"><span class="n">Cornish mussels</span><span class="p">£12</span><span class="d">Cider, leeks, cream, grilled bread</span><span class="a">Allergens: molluscs, milk, cereals containing gluten, sulphites, celery</span></div>
           <h4>Sides, all £5</h4>
           <div class="dish"><span class="n">Beef dripping chips <span class="tag gf">GF</span></span><span class="p">£5</span><span class="d">Cooked in a dedicated fryer. Ask for vegan chips cooked in rapeseed oil.</span><span class="a">Allergens: none of the 14</span></div>
           <div class="dish"><span class="n">Buttered greens <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: milk</span></div>
           <div class="dish"><span class="n">Mash <span class="tag">V</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: milk</span></div>
-          <div class="dish"><span class="n">House salad <span class="tag vg">VG</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: mustard, sulphites</span></div>
+          <div class="dish"><span class="n">House salad <span class="tag vg">VE</span> <span class="tag gf">GF</span></span><span class="p">£5</span><span class="a">Allergens: mustard, sulphites</span></div>
         </div>
         <div>
           <h4>Mains</h4>
-          <div class="dish"><span class="n">28-day aged sirloin, 250g <span class="tag gf">GF</span></span><span class="p">£32</span><span class="d">Beef dripping chips, watercress, peppercorn sauce</span><span class="a">Allergens: milk, celery, mustard, sulphites</span></div>
+          <div class="dish"><span class="n">28-day aged sirloin, 250g <span class="tag gf">GF</span></span><span class="p">£34</span><span class="d">Beef dripping chips, watercress, peppercorn sauce</span><span class="a">Allergens: milk, celery, mustard, sulphites</span></div>
           <div class="dish"><span class="n">Pan-roasted hake <span class="tag gf">GF</span></span><span class="p">£26</span><span class="d">Mussels, leeks, cider butter sauce</span><span class="a">Allergens: fish, molluscs, milk, sulphites</span></div>
           <div class="dish"><span class="n">Roast chicken supreme <span class="tag gf">GF</span></span><span class="p">£23</span><span class="d">Wild mushrooms, crushed potatoes, tarragon jus</span><span class="a">Allergens: milk, celery, sulphites</span></div>
           <div class="dish"><span class="n">Slow-cooked lamb shoulder</span><span class="p">£27</span><span class="d">Boulangère potatoes, salsa verde, spring greens</span><span class="a">Allergens: celery, mustard, sulphites, fish (anchovy in the salsa verde)</span></div>
           <div class="dish"><span class="n">Wild mushroom &amp; chestnut pie <span class="tag">V</span></span><span class="p">£19</span><span class="d">Mash, buttered greens, onion gravy</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery</span></div>
-          <div class="dish"><span class="n">Spiced aubergine &amp; chickpeas <span class="tag vg">VG</span></span><span class="p">£18</span><span class="d">Flatbread, tahini, pomegranate, herbs</span><span class="a">Allergens: cereals containing gluten, sesame</span></div>
+          <div class="dish"><span class="n">Spiced aubergine &amp; chickpeas <span class="tag vg">VE</span></span><span class="p">£16</span><span class="d">Flatbread, tahini, pomegranate, herbs</span><span class="a">Allergens: cereals containing gluten, sesame</span></div>
           <div class="dish"><span class="n">The Unreal burger</span><span class="p">£18</span><span class="d">Dexter beef, smoked cheddar, pickles, brioche bun, fries</span><span class="a">Allergens: cereals containing gluten, milk, eggs, mustard, sesame, sulphites</span></div>
           <h4>Desserts</h4>
           <div class="dish"><span class="n">Sticky toffee pudding <span class="tag">V</span></span><span class="p">£9</span><span class="d">Toffee sauce, clotted cream</span><span class="a">Allergens: cereals containing gluten, eggs, milk</span></div>
           <div class="dish"><span class="n">Dark chocolate tart <span class="tag">V</span></span><span class="p">£9</span><span class="d">Salted caramel, crème fraîche</span><span class="a">Allergens: cereals containing gluten, eggs, milk, soya</span></div>
           <div class="dish"><span class="n">Lemon posset <span class="tag">V</span></span><span class="p">£8</span><span class="d">Shortbread, Yorkshire rhubarb</span><span class="a">Allergens: milk, cereals containing gluten</span></div>
-          <div class="dish"><span class="n">Blood orange sorbet <span class="tag vg">VG</span> <span class="tag gf">GF</span></span><span class="p">£7</span><span class="a">Allergens: none of the 14</span></div>
+          <div class="dish"><span class="n">Blood orange sorbet <span class="tag vg">VE</span> <span class="tag gf">GF</span></span><span class="p">£7</span><span class="a">Allergens: none of the 14</span></div>
           <div class="dish"><span class="n">British cheeses</span><span class="p">£12</span><span class="d">Three cheeses, chutney, oatcakes, celery</span><span class="a">Allergens: milk, cereals containing gluten, celery, sulphites</span></div>
         </div>
       </div>
+      <p class="note">This is the Soho menu, which Manchester and Birmingham share. Bristol focuses on seafood from the South West coast, and Edinburgh adds a Scottish twist with Highland venison and Shetland mussels.</p>
     </div>
 
     <div class="grid g2">
       <div class="menu" id="set-lunch">
         <h3>Set lunch</h3>
-        <p class="sub">Tuesday to Friday, 12:00 to 2:30pm. Two courses £24, three courses £29.</p>
+        <p class="sub">Tuesday to Friday at lunch. Two courses £22, three courses £26.</p>
         <div class="dish"><span class="n">Starter</span><span class="p"></span><span class="d">Roast squash soup, or cured chalk-stream trout</span></div>
         <div class="dish"><span class="n">Main</span><span class="p"></span><span class="d">Roast chicken supreme, catch of the day, or spiced aubergine &amp; chickpeas</span></div>
         <div class="dish"><span class="n">Dessert</span><span class="p"></span><span class="d">Lemon posset, or blood orange sorbet</span></div>
-        <p class="note">Not available on Saturdays, Sundays, bank holidays or in December.</p>
+        <p class="note">Not available on Saturdays, Sundays or bank holidays.</p>
       </div>
       <div class="menu" id="sunday">
         <h3>Sunday roast</h3>
-        <p class="sub">Sunday 12:00 to 6:00pm, and bank holiday Mondays. Served with Yorkshire pudding, roast potatoes, seasonal vegetables and gravy.</p>
+        <p class="sub">Every Sunday. Served with Yorkshire pudding, roast potatoes, seasonal vegetables and gravy.</p>
         <div class="dish"><span class="n">Roast sirloin of beef</span><span class="p">£27</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery, sulphites</span></div>
         <div class="dish"><span class="n">Roast chicken</span><span class="p">£23</span><span class="a">Allergens: cereals containing gluten, eggs, milk, celery, sulphites</span></div>
         <div class="dish"><span class="n">Nut roast <span class="tag">V</span></span><span class="p">£19</span><span class="d">Vegan version available with vegan gravy, no Yorkshire pudding</span><span class="a">Allergens: tree nuts (walnut, cashew), cereals containing gluten, celery</span></div>
-        <div class="dish"><span class="n">Children's roast (under 12)</span><span class="p">£12</span></div>
-        <p class="note">The à la carte menu is not served on Sundays. Gluten-free roast available with 24 hours' notice.</p>
       </div>
       <div class="menu" id="children-menu">
         <h3>Children's menu</h3>
-        <p class="sub">Under 12s, every service. Two courses and a soft drink £12.</p>
-        <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Fish goujons and chips, mini cheeseburger, pasta with tomato sauce (vegan), or half portion of any roast on Sundays</span></div>
+        <p class="sub">Under 12s, every service. Two courses and a drink £8.95.</p>
+        <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Fish goujons and chips, mini cheeseburger, pasta with tomato sauce (vegan), or a half portion of any roast on Sundays</span></div>
         <div class="dish"><span class="n">Desserts</span><span class="p"></span><span class="d">Two scoops of ice cream, or a mini sticky toffee pudding</span></div>
-        <p class="note">Highchairs (we have 4) and colouring packs available. Please mention a highchair when you book.</p>
+        <p class="note">High chairs and baby changing facilities at every restaurant.</p>
       </div>
       <div class="menu" id="drinks">
         <h3>Drinks</h3>
         <p class="sub">Full wine, beer and cocktail list in the restaurant.</p>
         <div class="dish"><span class="n">House red, white or rosé</span><span class="p">£7.50 / £28</span><span class="d">175ml glass or bottle</span></div>
         <div class="dish"><span class="n">English sparkling wine</span><span class="p">£11 / £52</span></div>
-        <div class="dish"><span class="n">Fableton Brewery pale ale, pint</span><span class="p">£6.20</span></div>
+        <div class="dish"><span class="n">London pale ale, pint</span><span class="p">£6.20</span></div>
         <div class="dish"><span class="n">Classic cocktails</span><span class="p">from £11</span></div>
         <div class="dish"><span class="n">Alcohol-free cocktails and beers</span><span class="p">from £4.50</span></div>
-        <p class="note">Corkage: bring your own wine on Tuesdays only, £20 a bottle, up to 2 bottles per table. All wines contain sulphites.</p>
+        <p class="note">All wines contain sulphites.</p>
       </div>
     </div>
 
     <div class="menu" id="festive">
       <h3>Festive menu</h3>
-      <p class="sub">1 to 24 December, lunch and dinner. Three courses £45 per person, or £39 at lunch Tuesday to Friday. Groups of 7 or more eat from the festive menu throughout December.</p>
+      <p class="sub">1 to 24 December, lunch and dinner. Three courses £45 per person.</p>
       <div class="menu-cols">
         <div>
-          <div class="dish"><span class="n">Starters</span><span class="p"></span><span class="d">Celeriac and chestnut soup (VG), smoked salmon with soda bread, or ham hock terrine with piccalilli</span></div>
-          <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Bronze turkey with all the trimmings, roast hake with mussel cream, or mushroom and chestnut Wellington (VG)</span></div>
+          <div class="dish"><span class="n">Starters</span><span class="p"></span><span class="d">Celeriac and chestnut soup (VE), smoked salmon with soda bread, or ham hock terrine with piccalilli</span></div>
+          <div class="dish"><span class="n">Mains</span><span class="p"></span><span class="d">Bronze turkey with all the trimmings, roast hake with mussel cream, or mushroom and chestnut Wellington (VE)</span></div>
         </div>
         <div>
-          <div class="dish"><span class="n">Desserts</span><span class="p"></span><span class="d">Christmas pudding with brandy custard, chocolate and clementine tart, or blood orange sorbet (VG)</span></div>
-          <p class="note">Closed 25 and 26 December and 1 January. Open New Year's Eve with a six-course tasting menu at £85 per person (bookings only, from 6:00pm).</p>
+          <div class="dish"><span class="n">Desserts</span><span class="p"></span><span class="d">Christmas pudding with brandy custard, chocolate and clementine tart, or blood orange sorbet (VE)</span></div>
+          <p class="note">Soho, Manchester, Bristol and Birmingham are closed on 25 and 26 December. Edinburgh is closed on 25 December and 1 January.</p>
         </div>
       </div>
     </div>
@@ -279,30 +290,27 @@ footer h3{color:#fff;font-size:1rem}
 <section class="alt" id="booking">
   <div class="wrap">
     <div class="kicker">Reservations</div>
-    <h2>Booking policy</h2>
-    <p class="intro">Book online, by phone on 01632 960 123, or with our AI host, which answers the phone 24 hours a day, 7 days a week. Bookings open 90 days ahead. You'll get a confirmation by email and text, and a reminder the day before.</p>
+    <h2>Booking a table</h2>
+    <p class="intro">Book online, or call 020 7946 0000. Our AI host answers the phone for all five restaurants, 24 hours a day, 7 days a week. It will check which restaurant you'd like, then book, change or cancel your table and send a confirmation by text.</p>
     <div class="grid g2">
       <div class="card">
         <h3>Table bookings</h3>
         <ul class="policy">
-          <li><strong>1 to 6 guests:</strong> book online, by phone or with our AI host, any day and time we are open.</li>
-          <li><strong>7 to 12 guests:</strong> our team handles group bookings. Leave your details with our AI host and we will call you back within one working day. Groups need a £10 per person deposit, which comes off the bill.</li>
-          <li><strong>13 guests or more:</strong> please book the <a href="#private-dining">Cellar Room</a> or ask about exclusive hire.</li>
-          <li><strong>Table times:</strong> tables of 1 to 4 have 2 hours; tables of 5 or more have 2 hours 30 minutes. On Sunday all tables have 2 hours.</li>
-          <li><strong>Fully booked?</strong> Join the waiting list online or with our AI host and we will text you if a table comes up.</li>
-          <li><strong>Walk-ins</strong> are welcome at the bar (8 seats) and on the terrace (April to September, weather allowing), first come first served.</li>
-          <li>Tell us about birthdays, anniversaries, highchairs, wheelchair access or allergies when you book and we will add it to your reservation.</li>
+          <li><strong>1 to 11 guests:</strong> book online or with our AI host, any day and time the restaurant is open.</li>
+          <li><strong>12 guests or more:</strong> our team takes large group bookings. Our AI host will put you through to the restaurant team, or ask about <a href="#private-dining">private dining</a>.</li>
+          <li><strong>Walk-ins</strong> are welcome and we always keep some tables free for them, but we recommend booking, especially on Friday and Saturday evenings.</li>
+          <li><strong>Celebrations:</strong> let us know when you book and we can add a candle and a personalised message to a dessert.</li>
+          <li>Tell us about high chairs, wheelchair access or allergies when you book and we will add it to your reservation.</li>
         </ul>
       </div>
       <div class="card">
-        <h3>Cancellations and changes</h3>
+        <h3>Changes, payment and service</h3>
         <ul class="policy">
-          <li>You can move or cancel a booking free of charge up to <strong>24 hours</strong> before your booking time, online, by phone, with our AI host, or from the link in your confirmation.</li>
-          <li>We take card details (no charge) for Friday and Saturday dinner and for any table of 5 or more. For these bookings, cancelling with less than 24 hours' notice or not showing up costs <strong>£20 per person</strong>.</li>
-          <li>Group deposits (7 or more) are refunded in full if you cancel at least <strong>72 hours</strong> before. If your group gets smaller with less notice, we refund the deposit for up to 2 guests.</li>
-          <li>We hold tables for <strong>15 minutes</strong>. If you are running late, call us or tell our AI host and we will do our best to keep it.</li>
-          <li>A discretionary <strong>12.5% service charge</strong> is added to the bill. All of it goes to the team.</li>
-          <li>We accept all major cards, Apple Pay and Google Pay. We do not accept cash over £200 or cheques. Gift vouchers can be used against any bill.</li>
+          <li>You can move or cancel a booking online, by phone or with our AI host.</li>
+          <li>Starters are from £7, mains from £16 to £34 and desserts from £7.</li>
+          <li>A discretionary <strong>12.5% service charge</strong> is added to the bill.</li>
+          <li>You're welcome to bring your own birthday cake for a cakeage fee of <strong>£2 per person</strong>. Balloons are fine, but please no confetti.</li>
+          <li>Join <strong>Unreal Rewards</strong> on our website for free: one point for every pound you spend, a free dessert on your birthday, and £10 off when you reach 200 points.</li>
         </ul>
       </div>
     </div>
@@ -312,24 +320,22 @@ footer h3{color:#fff;font-size:1rem}
 <section id="private-dining">
   <div class="wrap">
     <div class="kicker">Private dining and events</div>
-    <h2>The Cellar Room</h2>
+    <h2>Private dining in Soho</h2>
     <div class="pdr">
       <div>
-        <p class="intro" style="margin-bottom:18px">Our private dining room sits in the old brick wine cellar below the restaurant. It has its own bar, a long oak table and a screen for presentations, and is ideal for birthdays, family celebrations and business dinners.</p>
+        <p class="intro" style="margin-bottom:18px">Our private dining room in Soho seats up to 20 guests, with set menus from £45 per person. It's ideal for birthdays, family celebrations and business dinners. Please email the team for availability.</p>
+        <p style="margin-bottom:10px"><strong>Private dining at our other restaurants</strong></p>
         <ul class="policy">
-          <li><strong>Capacity:</strong> up to 16 guests seated at one table, or 25 for a standing drinks reception.</li>
-          <li><strong>Menus:</strong> sharing feasts or set menus from £45 per person (three courses) or £55 per person (three courses with a glass of English sparkling wine on arrival). Your menu needs to be chosen 7 days before.</li>
-          <li><strong>Minimum spend</strong> on food and drink: £600 Sunday to Thursday, £900 Friday and Saturday evening, £400 at lunch.</li>
-          <li><strong>Deposit:</strong> £200 to confirm, refundable with 14 days' notice.</li>
-          <li><strong>Access:</strong> the Cellar Room is down a flight of 14 stairs and has no lift. For guests who cannot use stairs we can reserve a semi-private area in the main dining room for up to 12.</li>
-          <li><strong>Exclusive hire</strong> of the whole restaurant: up to 70 seated or 120 standing. Price on request.</li>
+          <li><strong>Manchester:</strong> private dining room for up to 30 guests, set menus from £40 per person.</li>
+          <li><strong>Edinburgh:</strong> vaulted private dining room for up to 16 guests, set menus from £45 per person.</li>
+          <li><strong>Bristol:</strong> private terrace for up to 40 guests, set menus from £40 per person.</li>
+          <li><strong>Birmingham:</strong> first-floor private dining room for up to 24 guests, set menus from £40 per person.</li>
         </ul>
       </div>
       <div class="callout">
         <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem">Enquire about an event</h3>
-        <p>Our events manager, Clementine Roux, replies to every enquiry within one working day. Give our AI host your date, number of guests and occasion and Clementine will call you back.</p>
-        <p>Phone <a href="tel:+441632960123"><strong>01632 960 123</strong></a><br>Email <a href="mailto:events@unrealrestaurant.example">events@unrealrestaurant.example</a></p>
-        <p style="margin-bottom:0">Christmas parties: the Cellar Room is already fully booked on Fridays and Saturdays in December. Weekday dates are still available.</p>
+        <p>Email the Soho team with your date, number of guests and occasion, and we'll come back to you with availability. Our AI host can also take your details.</p>
+        <p>Phone <a href="tel:+442079460000"><strong>020 7946 0000</strong></a><br>Email <a href="mailto:soho@unrealrestaurant.example">soho@unrealrestaurant.example</a></p>
       </div>
     </div>
   </div>
@@ -339,7 +345,7 @@ footer h3{color:#fff;font-size:1rem}
   <div class="wrap">
     <div class="kicker">Allergens and dietary needs</div>
     <h2>Allergen information</h2>
-    <p class="intro">We handle all 14 major allergens in our kitchen. Please tell us about any allergy or intolerance when you book and tell your server when you arrive, every time. Our AI host will note allergies on your booking and pass them to the kitchen, but cannot advise on whether a dish is safe for you. Our chefs will talk you through the options on the day, or call the restaurant to speak to the team.</p>
+    <p class="intro">We take allergies very seriously. Our menu lists the 14 major allergens for every dish, and our team can talk you through options on the day. Please tell your server about any allergies when you arrive. Our AI host will note allergies on your booking, but can't advise whether a dish is safe for you. We can't guarantee any dish is completely free from traces of allergens.</p>
     <div class="allergen-wrap">
       <table class="allergens">
         <thead>
@@ -371,58 +377,143 @@ footer h3{color:#fff;font-size:1rem}
       </table>
     </div>
     <div class="grid g3" style="margin-top:24px">
-      <div class="card"><h3>Gluten-free</h3><p>Dishes marked GF are made without gluten-containing ingredients. Our chips are cooked in a dedicated fryer. Gluten-free bread is available on request, and a gluten-free Sunday roast with 24 hours' notice.</p></div>
-      <div class="card"><h3>Vegan and vegetarian</h3><p>There is at least one vegan starter, main and dessert on every menu. Ask for our full vegan menu, which has 4 extra dishes, including a vegan Sunday roast.</p></div>
-      <div class="card"><h3>Nuts and peanuts</h3><p>We do not use peanuts in any dish. Tree nuts are used in the burrata, nut roast and some desserts. As all dishes are made in one kitchen, we cannot guarantee any dish is free from traces of allergens.</p></div>
+      <div class="card"><h3>Gluten-free</h3><p>Many dishes can be made gluten-free. Look for the GF marker on the menu. Our chips are cooked in a dedicated fryer.</p></div>
+      <div class="card"><h3>Vegan and vegetarian</h3><p>We have plenty of vegetarian and vegan dishes. Look for the V and VE markers on the menu, and let your server know your requirements on the day.</p></div>
+      <div class="card"><h3>Nuts and peanuts</h3><p>Tree nuts are used in the burrata, nut roast and some desserts. As all dishes are made in one kitchen, we can't guarantee any dish is free from traces of allergens.</p></div>
     </div>
   </div>
 </section>
 
-<section id="about">
+<section id="restaurants">
+  <div class="wrap">
+    <div class="kicker">Our restaurants</div>
+    <h2>Five restaurants, one AI host</h2>
+    <p class="intro">Soho is our flagship. Each restaurant has its own opening hours, parking and private dining, and the same AI host answers the phone and webchat for all of them.</p>
+    <div class="grid g2 sites">
+
+      <div class="card site here" id="soho">
+        <span class="here-badge">You're here</span>
+        <h3>Unreal Restaurant London Soho</h3>
+        <p>12 Imaginary Street, Soho, London, W1D 1AA. A five-minute walk from Tottenham Court Road station.</p>
+        <p><a href="tel:+442079460000">020 7946 0000</a> · <a href="mailto:soho@unrealrestaurant.example">soho@unrealrestaurant.example</a></p>
+        <table class="hours"><tr><td>Mon to Thu</td><td>12:00 to 11:00pm</td></tr><tr><td>Fri</td><td>12:00 to midnight</td></tr><tr><td>Sat</td><td>11:00am to midnight</td></tr><tr><td>Sun</td><td>11:00am to 10:00pm</td></tr></table>
+        <dl class="facts">
+          <dt>Parking</dt><dd>No parking of our own. The nearest car park is the NCP on Imaginary Square, about five minutes' walk. Soho is in the Congestion Charge zone, so we recommend public transport.</dd>
+          <dt>Access</dt><dd>Step-free access from the street, an accessible toilet on the ground floor and space for wheelchairs at most tables.</dd>
+          <dt>Bikes</dt><dd>No space inside, but public cycle racks are about a minute's walk away.</dd>
+          <dt>Private dining</dt><dd>Up to 20 guests, set menus from £45 per person.</dd>
+          <dt>Takeaway</dt><dd>Full menu for collection from our website, or through the main delivery apps.</dd>
+        </dl>
+      </div>
+
+      <div class="card site" id="manchester">
+        <h3>Unreal Restaurant Manchester Northern Quarter</h3>
+        <p>34 Makebelieve Lane, Northern Quarter, Manchester, M4 1AA. A short walk from Piccadilly station.</p>
+        <p><a href="tel:+441614960000">0161 496 0000</a> · <a href="mailto:manchester@unrealrestaurant.example">manchester@unrealrestaurant.example</a></p>
+        <table class="hours"><tr class="closed"><td>Mon</td><td>Closed</td></tr><tr><td>Tue to Thu</td><td>12:00 to 10:00pm</td></tr><tr><td>Fri</td><td>12:00 to 11:00pm</td></tr><tr><td>Sat</td><td>11:00am to 11:00pm</td></tr><tr><td>Sun</td><td>11:00am to 9:00pm</td></tr></table>
+        <dl class="facts">
+          <dt>Parking</dt><dd>No parking of our own, but there's a multi-storey car park on Makebelieve Lane, two minutes' walk away.</dd>
+          <dt>Access</dt><dd>Ground floor with step-free access and an accessible toilet. Let us know when booking and we'll save you an easy-access table.</dd>
+          <dt>Bikes</dt><dd>Covered bike rack right outside the front door. Please bring your own lock.</dd>
+          <dt>Private dining</dt><dd>Up to 30 guests, set menus from £40 per person.</dd>
+          <dt>Takeaway</dt><dd>Full menu for collection from our website, or through the main delivery apps.</dd>
+        </dl>
+      </div>
+
+      <div class="card site" id="edinburgh">
+        <h3>Unreal Restaurant Edinburgh Old Town</h3>
+        <p>7 Fable Close, Old Town, Edinburgh, EH1 1AA. Just off the Royal Mile.</p>
+        <p><a href="tel:+441314960000">0131 496 0000</a> · <a href="mailto:edinburgh@unrealrestaurant.example">edinburgh@unrealrestaurant.example</a></p>
+        <table class="hours"><tr><td>Mon to Thu</td><td>12:00 to 10:00pm</td></tr><tr><td>Fri and Sat</td><td>12:00 to 11:00pm</td></tr><tr><td>Sun</td><td>12:00 to 9:00pm</td></tr><tr class="closed"><td>25 Dec and 1 Jan</td><td>Closed</td></tr></table>
+        <dl class="facts">
+          <dt>Menu</dt><dd>Modern British with a Scottish twist, including Highland venison and Shetland mussels.</dd>
+          <dt>Parking</dt><dd>No parking of our own. The nearest car park is on Fable Street, about seven minutes' walk. Old Town streets are narrow, so we recommend public transport.</dd>
+          <dt>Access</dt><dd>A historic building. The ground-floor dining room has step-free access via the side entrance and an accessible toilet. The upstairs mezzanine is reached by stairs only.</dd>
+          <dt>Bikes</dt><dd>No bikes inside and no rack on our street. The nearest cycle racks are about five minutes' walk away.</dd>
+          <dt>Private dining</dt><dd>Vaulted room for up to 16 guests, set menus from £45 per person.</dd>
+          <dt>Takeaway</dt><dd>Full menu for collection only. Please order on our website.</dd>
+        </dl>
+      </div>
+
+      <div class="card site" id="bristol">
+        <h3>Unreal Restaurant Bristol Harbourside</h3>
+        <p>21 Dreamers Quay, Harbourside, Bristol, BS1 1AA. Opposite the waterfront.</p>
+        <p><a href="tel:+441174960000">0117 496 0000</a> · <a href="mailto:bristol@unrealrestaurant.example">bristol@unrealrestaurant.example</a></p>
+        <table class="hours"><tr class="closed"><td>Mon and Tue</td><td>Closed</td></tr><tr><td>Wed and Thu</td><td>12:00 to 10:00pm</td></tr><tr><td>Fri</td><td>12:00 to 11:00pm</td></tr><tr><td>Sat</td><td>10:00am to 11:00pm</td></tr><tr><td>Sun</td><td>10:00am to 9:00pm</td></tr></table>
+        <dl class="facts">
+          <dt>Menu</dt><dd>Modern British with a focus on seafood from the South West coast, steaks from the grill and a Sunday roast.</dd>
+          <dt>Parking</dt><dd>Pay-and-display car park right next to us on Dreamers Quay, free after 6pm.</dd>
+          <dt>Access</dt><dd>Level access throughout, including the terrace, and an accessible toilet.</dd>
+          <dt>Bikes</dt><dd>Bike stands on the quayside next to the restaurant. Folding bikes can be left with staff at the front desk.</dd>
+          <dt>Dogs</dt><dd>Welcome on the terrace and in the bar area.</dd>
+          <dt>Private dining</dt><dd>Private terrace for up to 40 guests, set menus from £40 per person.</dd>
+        </dl>
+      </div>
+
+      <div class="card site" id="birmingham">
+        <h3>Unreal Restaurant Birmingham Jewellery Quarter</h3>
+        <p>5 Fiction Row, Jewellery Quarter, Birmingham, B3 1AA. Two minutes from Jewellery Quarter station.</p>
+        <p><a href="tel:+441214960000">0121 496 0000</a> · <a href="mailto:birmingham@unrealrestaurant.example">birmingham@unrealrestaurant.example</a></p>
+        <table class="hours"><tr><td>Mon and Tue</td><td>5:00 to 10:00pm</td></tr><tr><td>Wed and Thu</td><td>12:00 to 10:00pm</td></tr><tr><td>Fri and Sat</td><td>12:00 to 11:00pm</td></tr><tr><td>Sun</td><td>12:00 to 8:00pm</td></tr></table>
+        <dl class="facts">
+          <dt>Parking</dt><dd>Small free car park behind the restaurant for diners, first come, first served.</dd>
+          <dt>Access</dt><dd>A ramp at the main entrance, a lift to the first floor and an accessible toilet on each floor.</dd>
+          <dt>Bikes</dt><dd>Bike racks in our car park behind the restaurant, free for diners.</dd>
+          <dt>Private dining</dt><dd>First-floor room for up to 24 guests, set menus from £40 per person.</dd>
+          <dt>Takeaway</dt><dd>Full menu for collection from our website, or through the main delivery apps.</dd>
+        </dl>
+      </div>
+
+    </div>
+    <p class="note">Unless shown otherwise, every restaurant is closed on 25 and 26 December.</p>
+  </div>
+</section>
+
+<section class="alt" id="about">
   <div class="wrap team">
     <div class="kicker">About us</div>
     <h2>Friendly faces, fictional names</h2>
-    <p class="intro">Unreal Restaurant opened in 2019 in a former Victorian bakery. We buy from farms within 40 miles of Fableton, our fish comes from day boats on the south coast, and our bread is baked here every morning.</p>
+    <p class="intro">Unreal Restaurant started in Soho and now has five restaurants across the UK. Every one cooks modern British food from seasonal ingredients, with a few local dishes on each menu.</p>
     <div class="grid g3">
-      <div class="card"><div class="avatar" style="background:#2f4a3a">BT</div><h3>Basil Thyme</h3><p class="role">Chef Patron</p><p>Basil founded Unreal Restaurant after ten years cooking in London. He writes the menus and runs the pass most evenings.</p></div>
-      <div class="card"><div class="avatar" style="background:#8c2f39">JO</div><h3>Juniper Oakes</h3><p class="role">General Manager</p><p>Juniper looks after the dining room, the wine list and any feedback about your visit.</p></div>
-      <div class="card"><div class="avatar" style="background:#c79a4b">CR</div><h3>Clementine Roux</h3><p class="role">Events Manager</p><p>Clementine plans private dining, group bookings, Christmas parties and exclusive hire.</p></div>
+      <div class="card"><div class="avatar" style="background:#2f4a3a">BT</div><h3>Basil Thyme</h3><p class="role">Chef Patron</p><p>Basil founded Unreal Restaurant in Soho. He writes the menus and still runs the pass most evenings.</p></div>
+      <div class="card"><div class="avatar" style="background:#8c2f39">JO</div><h3>Juniper Oakes</h3><p class="role">General Manager, Soho</p><p>Juniper looks after the Soho dining room, the wine list and any feedback about your visit.</p></div>
+      <div class="card"><div class="avatar" style="background:#c79a4b">CR</div><h3>Clementine Roux</h3><p class="role">Events Manager</p><p>Clementine plans private dining, large group bookings and Christmas parties across all five restaurants.</p></div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="visit">
+<section id="visit">
   <div class="wrap">
     <div class="kicker">Find us</div>
-    <h2>Getting here</h2>
+    <h2>Getting to Soho</h2>
     <div class="grid g3">
-      <div class="card"><h3>Address</h3><p>Unreal Restaurant<br>27 Daydream Street<br>Fableton<br>FB2 7UR</p><p>Phone: <a href="tel:+441632960123">01632 960 123</a><br>Email: <a href="mailto:hello@unrealrestaurant.example">hello@unrealrestaurant.example</a></p></div>
-      <div class="card"><h3>Parking and transport</h3><p>We have no car park of our own. <strong>Daydream Street car park</strong> (pay and display) is a 2-minute walk, and is free after 6:00pm and all day on Sunday. Two disabled bays are right outside the restaurant.</p><p>Fableton station is a 5-minute walk. Buses 7 and 21 stop on Market Square. Taxis: Fableton Cars, 01632 960 456.</p></div>
-      <div class="card"><h3>Accessibility</h3><p>Step-free entrance, bar and main dining room, with an accessible toilet on the ground floor. The Cellar Room is down stairs only. Large-print menus available. Assistance dogs welcome everywhere; other dogs are welcome in the bar and on the terrace.</p></div>
+      <div class="card"><h3>Address</h3><p>Unreal Restaurant Soho<br>12 Imaginary Street<br>Soho, London<br>W1D 1AA</p><p>Phone: <a href="tel:+442079460000">020 7946 0000</a><br>Email: <a href="mailto:soho@unrealrestaurant.example">soho@unrealrestaurant.example</a></p></div>
+      <div class="card"><h3>Parking and transport</h3><p>We don't have our own parking. The nearest car park is the <strong>NCP on Imaginary Square</strong>, about five minutes' walk away. Soho is in the Congestion Charge zone, so we recommend public transport.</p><p>Tottenham Court Road station is a five-minute walk. There are public cycle racks just round the corner.</p></div>
+      <div class="card"><h3>Accessibility</h3><p>Step-free access from the street, an accessible toilet on the ground floor and space for wheelchairs at most tables. Assistance dogs are always welcome, and well-behaved dogs are welcome in the bar area.</p></div>
     </div>
   </div>
 </section>
 
-<section id="faq">
+<section class="alt" id="faq">
   <div class="wrap">
     <div class="kicker">Questions</div>
     <h2>Frequently asked questions</h2>
-    <details><summary>Are you open on Mondays?</summary><p>No. We are closed on Mondays, except bank holiday Mondays when we open from 12:00 to 5:00pm for Sunday lunch.</p></details>
-    <details><summary>What time is the last booking?</summary><p>2:00pm at lunch, 9:00pm Tuesday to Thursday, 9:30pm Friday and Saturday, and 5:00pm on Sunday.</p></details>
-    <details><summary>How far ahead can I book?</summary><p>Up to 90 days ahead, online, by phone or with our AI host, which answers 24 hours a day.</p></details>
-    <details><summary>Can I book for a large group?</summary><p>Our AI host and website can book up to 6 guests. For 7 to 12 guests our team will call you back within one working day to arrange the booking and a £10 per person deposit. For 13 or more, ask about the Cellar Room or exclusive hire.</p></details>
-    <details><summary>Is there a charge if I cancel?</summary><p>No, if you cancel at least 24 hours before. For Friday and Saturday dinner and tables of 5 or more, late cancellations and no-shows are charged £20 per person.</p></details>
-    <details><summary>How long can we keep the table?</summary><p>2 hours for tables of 1 to 4, and 2 hours 30 minutes for 5 or more. On Sundays all tables have 2 hours. If the table isn't needed after you, you're welcome to stay.</p></details>
-    <details><summary>Do you have vegan and gluten-free options?</summary><p>Yes. Every menu has vegan and gluten-free dishes, and we have a separate vegan menu. Gluten-free Sunday roast needs 24 hours' notice.</p></details>
-    <details><summary>Can you tell me if a dish is safe for my allergy?</summary><p>Please speak to our team: call 01632 960 123 during opening hours or tell your server. Our allergen table lists the 14 major allergens in each dish, and our AI host will add your allergy to your booking, but it can't advise whether a dish is safe for you.</p></details>
-    <details><summary>Are children welcome?</summary><p>Yes, at every service. We have a children's menu for under 12s at £12, 4 highchairs and baby changing. Please mention a highchair when you book.</p></details>
-    <details><summary>Can I bring a birthday cake?</summary><p>Yes. We charge £2.50 per person for cakeage, which includes plating and candles. Let us know when you book and we'll keep it in the fridge.</p></details>
-    <details><summary>Can I bring my own wine?</summary><p>On Tuesdays only, with £20 corkage per bottle and up to 2 bottles per table.</p></details>
-    <details><summary>Is there a dress code?</summary><p>No, come as you are. Smart casual is typical in the evening.</p></details>
-    <details><summary>Are dogs allowed?</summary><p>Dogs are welcome in the bar and on the terrace, but not in the main dining room. Assistance dogs are welcome everywhere.</p></details>
-    <details><summary>Do you sell gift vouchers?</summary><p>Yes, for any amount from £25, valid for 12 months. Buy them online or at the restaurant. They can be used for food, drink and service.</p></details>
-    <details><summary>Do you do takeaway or delivery?</summary><p>No, we are dine-in only. Our Sunday roast cannot be ordered for takeaway.</p></details>
-    <details><summary>Is the service charge included?</summary><p>A discretionary 12.5% service charge is added to every bill, and all of it goes to the team. You can ask for it to be removed.</p></details>
+    <details><summary>What are your opening hours?</summary><p>Soho is open Monday to Thursday 12:00 to 11:00pm, Friday 12:00 to midnight, Saturday 11:00am to midnight and Sunday 11:00am to 10:00pm. Hours differ at our other restaurants, see <a href="#restaurants">our restaurants</a>.</p></details>
+    <details><summary>Can I walk in without a booking?</summary><p>Yes. Walk-ins are welcome and we always keep some tables free for them, but we recommend booking, especially on Friday and Saturday evenings.</p></details>
+    <details><summary>Can I book for a large group?</summary><p>Our AI host can book tables for up to 11 guests. For 12 or more, it will put you through to the restaurant team, or ask about private dining.</p></details>
+    <details><summary>Can I get a confirmation by text?</summary><p>Yes. When our AI host books your table it can send you a confirmation by text.</p></details>
+    <details><summary>Do you have vegan and gluten-free options?</summary><p>We have plenty of vegetarian and vegan dishes, and many dishes can be made gluten-free. Look for the V, VE and GF markers on the menu, and let your server know your requirements on the day.</p></details>
+    <details><summary>Can you tell me if a dish is safe for my allergy?</summary><p>Our menu lists the 14 major allergens for every dish, and our team can talk you through options on the day. Please tell your server about any allergies when you arrive. Our AI host will add your allergy to your booking, but can't advise whether a dish is safe for you.</p></details>
+    <details><summary>Are children welcome?</summary><p>Yes, at all times. We have high chairs, baby changing facilities and a kids' menu for under 12s at £8.95 for two courses and a drink.</p></details>
+    <details><summary>Can I bring a birthday cake?</summary><p>Yes, for a cakeage fee of £2 per person. Let us know when booking and we can add a candle and a personalised message to a dessert. Balloons are fine, but please no confetti.</p></details>
+    <details><summary>Is there a dress code?</summary><p>No, smart casual is perfect. Come as you are.</p></details>
+    <details><summary>Are dogs allowed?</summary><p>Well-behaved dogs are welcome in our bar area (and on the terrace in Bristol), and assistance dogs are welcome everywhere. We'll happily bring a water bowl.</p></details>
+    <details><summary>Where can I park?</summary><p>In Soho, the nearest car park is the NCP on Imaginary Square, about five minutes' walk away. Parking is different at each restaurant, see <a href="#restaurants">our restaurants</a>.</p></details>
+    <details><summary>Can I bring my bike?</summary><p>We don't have space for bikes inside the Soho restaurant, but there are public cycle racks just round the corner.</p></details>
+    <details><summary>Do you do takeaway or delivery?</summary><p>Yes. You can order from our full menu on our website for collection, or through the main delivery apps. Edinburgh offers collection only.</p></details>
+    <details><summary>Do you have a loyalty scheme?</summary><p>Yes. Join Unreal Rewards on our website for free. You earn one point for every pound you spend, get a free dessert on your birthday, and £10 off when you reach 200 points.</p></details>
+    <details><summary>How do I make a complaint?</summary><p>We're sorry to hear something wasn't right. Please email the restaurant team with the date and time of your visit and what happened, and the general manager will get back to you within two working days.</p></details>
+    <details><summary>Is the service charge included?</summary><p>A discretionary 12.5% service charge is added to the bill.</p></details>
   </div>
 </section>
 
@@ -431,11 +522,11 @@ footer h3{color:#fff;font-size:1rem}
     <div class="book">
       <div>
         <h2>Book a table</h2>
-        <p>Call any time, day or night. Our AI host can book, move or cancel a table for up to 6 guests, add you to the waiting list, answer questions about the menu and opening hours, and take details for group and private dining enquiries. Our team answers the phone during opening hours.</p>
+        <p>Call any time, day or night. Our AI host answers for all five restaurants. It can book, move or cancel a table for up to 11 guests, answer questions about the menu, opening hours and parking, and put you through to the team for large groups and private dining.</p>
       </div>
       <div>
-        <a class="btn" href="tel:+441632960123">Call 01632 960 123</a>
-        <p style="margin-top:14px">Bookings for 1 to 6 guests, up to 90 days ahead.</p>
+        <a class="btn" href="tel:+442079460000">Call Soho 020 7946 0000</a>
+        <p style="margin-top:14px">Or try the chat in the bottom right corner.</p>
       </div>
     </div>
   </div>
@@ -446,11 +537,11 @@ footer h3{color:#fff;font-size:1rem}
 <footer>
   <div class="wrap">
     <div class="grid">
-      <div><h3>Unreal Restaurant</h3><p>27 Daydream Street, Fableton, FB2 7UR<br>01632 960 123<br>hello@unrealrestaurant.example</p></div>
-      <div><h3>Opening hours</h3><p>Mon closed<br>Tue to Thu 12:00 to 2:30pm, 5:30 to 10:00pm<br>Fri and Sat 12:00 to 2:30pm, 5:30 to 10:30pm<br>Sun 12:00 to 6:00pm</p></div>
-      <div><h3>Private dining</h3><p>The Cellar Room, up to 16 seated<br>events@unrealrestaurant.example</p></div>
+      <div><h3>Unreal Restaurant Soho</h3><p>12 Imaginary Street, Soho, London, W1D 1AA<br>020 7946 0000<br>soho@unrealrestaurant.example</p></div>
+      <div><h3>Soho opening hours</h3><p>Mon to Thu 12:00 to 11:00pm<br>Fri 12:00 to midnight<br>Sat 11:00am to midnight<br>Sun 11:00am to 10:00pm</p></div>
+      <div><h3>Our restaurants</h3><p><a href="#soho">London Soho</a><br><a href="#manchester">Manchester Northern Quarter</a><br><a href="#edinburgh">Edinburgh Old Town</a><br><a href="#bristol">Bristol Harbourside</a><br><a href="#birmingham">Birmingham Jewellery Quarter</a></p></div>
     </div>
-    <div class="fine">Unreal Restaurant is fictional. The restaurant, people, address, phone numbers (Ofcom drama numbers) and emails are made up for demonstration only. Built by <a href="https://talkcx.co.uk">TalkCX</a> to showcase an AI host for restaurants powered by PolyAI.</div>
+    <div class="fine">Unreal Restaurant is fictional. The restaurants, people, addresses, phone numbers (Ofcom drama numbers) and emails are made up for demonstration only. Built by <a href="https://talkcx.co.uk">TalkCX</a> to showcase an AI host for restaurants powered by PolyAI.</div>
   </div>
 </footer>
 
