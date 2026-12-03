@@ -1046,10 +1046,10 @@ No. All prices exclude VAT.
 
  Book a call
 
-## Blog: How to build a business case for Contact Centre AI in five steps
+## Blog: Contact Centre AI and automating conversations: build the business case in five steps
 https://talkcx.co.uk/blog/business-case-contact-centre-ai.html (2026-12-03)
 
-January is when a lot of budgets get signed off. If you'd like to bring Contact Centre AI into your team next year, a clear business case makes that conversation much easier. The good news is you don't need a consultant's spreadsheet or months of analysis. Most of what you need is already in your phone system and your team's heads.
+January is when a lot of budgets get signed off. If you'd like to bring Contact Centre AI into your team next year and start automating conversations, a clear business case makes that conversation much easier. The good news is you don't need a consultant's spreadsheet or months of analysis. Most of what you need is already in your phone system and your team's heads.
 
  Here's a simple five-step approach that works well for small and mid-sized UK contact centres.
 
@@ -1073,6 +1073,8 @@ January is when a lot of budgets get signed off. If you'd like to bring Contact 
 
 - Average handling time for the call types you picked in step 1.
 
+- If your calls lead to sales or bookings: your conversion rate on calls, average order or booking value, and your cost of sale today.
+
 ### Step 3: Work out what changes
 
  Now picture those call types handled by an AI call centre agent. Keep the estimates sensible and talk them through with your team leaders. The benefits usually fall into a few areas:
@@ -1082,6 +1084,10 @@ January is when a lot of budgets get signed off. If you'd like to bring Contact 
 - Fewer missed calls. Every call answered straight away, including at peak and out of hours.
 
 - Better peak cover. Less need for overtime or temporary staff in your busiest weeks.
+
+- More sales and bookings. Calls that used to ring out or go to voicemail become orders and appointments, including evenings and weekends. Multiply the extra calls answered by your conversion rate and average value.
+
+- Lower cost of sale. When routine enquiries and bookings are handled automatically, each sale or booking costs less to win, and your team's time goes on the conversations most likely to convert.
 
 - Happier callers and agents. Shorter waits for customers, and less repetition for your people.
 
@@ -1099,13 +1105,17 @@ January is when a lot of budgets get signed off. If you'd like to bring Contact 
 
  Your business case can fit on two pages: the calls you'll start with, the numbers behind them, the benefits, the full cost and how you'll measure success. Short, clear and built on your own data is exactly what gets approved.
 
- If you'd like help pulling the numbers together or sense-checking your estimates, have a look at our services or get in touch. We're happy to help you build a case that stands up.
+### Try our ROI tool
+
+ To make this easier, I've built an ROI tool that turns your call volumes, handling times, bookings and cost of sale into a clear return on investment for Contact Centre AI. If you'd like to run your own numbers through it, get in touch and I'll take you through it.
+
+ You can also have a look at our services if you'd like help pulling the numbers together or sense-checking your estimates. We're happy to help you build a case that stands up.
 
 ### FAQ
 
 ### What should a Contact Centre AI business case include?
 
- The call types you'll start with, your current volumes and wait times, the expected benefits, the full cost including integration and ongoing care, and how you'll measure success.
+ The call types you'll start with, your current volumes and wait times, the expected benefits (including extra sales or bookings and a lower cost of sale), the full cost including integration and ongoing care, and how you'll measure success.
 
 ### Do I need perfect data to build the case?
 
