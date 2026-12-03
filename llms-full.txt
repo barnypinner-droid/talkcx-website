@@ -1046,6 +1046,85 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: Contact Centre AI and automating conversations: build the business case in five steps
+https://talkcx.co.uk/blog/business-case-contact-centre-ai.html (2026-12-03)
+
+January is when a lot of budgets get signed off. If you'd like to bring Contact Centre AI into your team next year and start automating conversations, a clear business case makes that conversation much easier. The good news is you don't need a consultant's spreadsheet or months of analysis. Most of what you need is already in your phone system and your team's heads.
+
+ Here's a simple five-step approach that works well for small and mid-sized UK contact centres.
+
+### Step 1: Pick the calls an AI voice agent should handle first
+
+ Start by listing your most common call types. For each one, ask three questions: Do we get a lot of these? Do they follow a pattern? Can they be finished without a person? The calls that score well on all three are your starting point. Typical examples are order status, appointment changes, opening hours, simple account questions and out-of-hours messages.
+
+ Two or three call types is plenty for a first phase. It keeps the project focused and gives you clear numbers to report on.
+
+### Step 2: Gather the numbers you already have
+
+ Pull a few months of data from your phone system or CCaaS platform:
+
+- Total calls by hour and by day, so you can see your peaks.
+
+- Abandoned calls and average wait times, especially at busy times.
+
+- Calls that come in out of hours.
+
+- A rough split of calls by type. If your system doesn't record this, ask your team to tally calls for a week. It's quick and surprisingly accurate.
+
+- Average handling time for the call types you picked in step 1.
+
+- If your calls lead to sales or bookings: your conversion rate on calls, average order or booking value, and your cost of sale today.
+
+### Step 3: Work out what changes
+
+ Now picture those call types handled by an AI call centre agent. Keep the estimates sensible and talk them through with your team leaders. The benefits usually fall into a few areas:
+
+- Time back for your team. Hours spent on routine calls that can go to complex, sensitive or high-value conversations instead.
+
+- Fewer missed calls. Every call answered straight away, including at peak and out of hours.
+
+- Better peak cover. Less need for overtime or temporary staff in your busiest weeks.
+
+- More sales and bookings. Calls that used to ring out or go to voicemail become orders and appointments, including evenings and weekends. Multiply the extra calls answered by your conversion rate and average value.
+
+- Lower cost of sale. When routine enquiries and bookings are handled automatically, each sale or booking costs less to win, and your team's time goes on the conversations most likely to convert.
+
+- Happier callers and agents. Shorter waits for customers, and less repetition for your people.
+
+ Use your own figures from step 2 rather than industry averages. A business case built on your numbers is far more convincing to a finance director.
+
+### Step 4: Include the full cost
+
+ A credible case shows the whole picture. Include the platform or usage cost, the design and build, any integration with your CRM or booking system, testing, and the time someone in your team will spend looking after the AI agent each week. Ask suppliers for pricing based on your actual call volumes, including your busiest month.
+
+### Step 5: Agree how you'll measure success
+
+ Finish with two or three measures you'll track from day one, such as calls fully handled by the AI, abandoned calls at peak and time your team gets back. Add a review point after the first couple of months. This shows you've planned for results, not just for launch, and it gives you the evidence to expand to more call types later.
+
+### Putting it together
+
+ Your business case can fit on two pages: the calls you'll start with, the numbers behind them, the benefits, the full cost and how you'll measure success. Short, clear and built on your own data is exactly what gets approved.
+
+### Try our ROI tool
+
+ To make this easier, I've built an ROI tool that turns your call volumes, handling times, bookings and cost of sale into a clear return on investment for Contact Centre AI. If you'd like to run your own numbers through it, get in touch and I'll take you through it.
+
+ You can also have a look at our services if you'd like help pulling the numbers together or sense-checking your estimates. We're happy to help you build a case that stands up.
+
+### FAQ
+
+### What should a Contact Centre AI business case include?
+
+ The call types you'll start with, your current volumes and wait times, the expected benefits (including extra sales or bookings and a lower cost of sale), the full cost including integration and ongoing care, and how you'll measure success.
+
+### Do I need perfect data to build the case?
+
+ No. A few months of call data plus a week of your team tallying call types is usually enough for a solid first estimate.
+
+### How long does it take to see results?
+
+ Most teams can see early results within the first couple of months after go-live, as long as they start with the right call types and review progress regularly.
+
 ## Blog: Top tips for deploying voice AI in your contact centre
 https://talkcx.co.uk/blog/top-tips-deploying-voice-ai.html (2026-11-30)
 
