@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=DM+Sans:wght@400;500;700;800;900&display=swap" />
 <link rel="preload" href="assets/img/talkcx-logo.png" as="image" />
-<link rel="stylesheet" href="assets/css/style.css?v=20261202b" />
+<link rel="stylesheet" href="assets/css/style.css?v=20261207a" />
 <script src="assets/js/analytics.js" defer></script>
 <script type="application/ld+json">
 {
@@ -328,11 +328,12 @@
     <div class="hero-actions">
       <a href="https://calendar.app.google/L8kcdCoEQL7EJN2VA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a call</a>
     </div>
-    <a href="tel:+447882955913" class="try-it">
+    <div class="try-it">
       <span class="try-it-label">Try it out</span>
-      <span class="try-it-text">Call our AI agent and book an appointment</span>
-      <span class="try-it-number">+44 7882 955913</span>
-    </a>
+      <span class="try-it-text">Talk to our AI agent and book an appointment</span>
+      <button type="button" class="btn btn-primary try-it-button" id="try-it-start">Talk to Alex</button>
+      <a href="tel:+447882955913" class="try-it-phone">or call +44 7882 955913</a>
+    </div>
   </section>
 
 
@@ -396,6 +397,12 @@
 
 <script src="assets/js/main.js"></script>
 <script src="assets/js/demo-calls.js?v=20261202b" defer></script>
+<script src="https://messaging.uk-1.poly.ai/widget/PRYwBnvmbinqd_golWHXz2hbecyJdJAUrj0_ntWh5sk.js" data-show-icon="false"></script>
+<script>
+  document.getElementById('try-it-start').addEventListener('click', function () {
+    if (window.WebchatAPI && window.WebchatAPI.openWidget) window.WebchatAPI.openWidget();
+  });
+</script>
 <script>
 (function () {
   var realLogo = document.getElementById("hero-intro-logo");
