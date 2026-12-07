@@ -589,6 +589,11 @@ footer.site-footer {
 .try-it-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--neon-yellow); }
 .try-it-text { color: var(--text-dim); }
 .try-it-number { font-family: "DM Sans", sans-serif; font-size: 1.6rem; font-weight: 800; color: var(--text); }
+.try-it-button { font-family: inherit; margin-top: 10px; font-size: 1.05rem; padding: 12px 28px; cursor: pointer; }
+.try-it-phone { margin-top: 6px; font-size: 0.9rem; color: var(--text-dim); text-decoration: underline; text-underline-offset: 3px; }
+.try-it-phone:hover { color: var(--text); }
+/* PolyAI widget panel: pin bottom right (the iframe has no offsets of its own) */
+#poly-ai-chat { position: fixed !important; right: 24px; bottom: 24px; z-index: 1000; }
 
 /* ---------- Partner logos ---------- */
 .partner-card.avant .badge { background: var(--neon-magenta); }
