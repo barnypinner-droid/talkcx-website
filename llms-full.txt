@@ -1046,6 +1046,59 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: How Contact Centre AI makes your agents' jobs better
+https://talkcx.co.uk/blog/contact-centre-ai-better-agent-jobs.html (2026-12-07)
+
+Most conversations about Contact Centre AI start with callers: shorter waits, faster answers, calls picked up at any hour. All true. But some of the biggest wins land with the people on your team. Done well, an AI voice agent makes your agents' jobs more varied, less pressured and more rewarding.
+
+ That matters. In MaxContact's latest UK benchmarking, 52.6% of contact centres reported rising agent workload. Here's how AI can help turn that around.
+
+### 1. Fewer repetitive calls
+
+ Every contact centre has calls that come in again and again: order status, opening hours, password resets, appointment changes. They're important to callers, but answering the same question fifty times a day wears people down. An AI voice agent can handle many of these end to end, so your team spends more of the day on conversations that use their skills.
+
+### 2. Calmer peaks
+
+ Monday mornings, the first day of a sale, the week before Christmas. When queues build, agents feel it: back-to-back calls, frustrated callers who've been waiting, no time to breathe between them. With AI answering the routine calls straight away, the queue your people face is shorter and the callers reaching them are less wound up.
+
+### 3. Better-prepared conversations
+
+ When a call does need a person, the AI agent can take the caller's details and the reason for the call first, then pass that across with the transfer. Your agent picks up knowing who they're talking to and what they need. No awkward start, no repeating questions, and a quicker route to sorting the problem.
+
+### 4. More time for the calls that matter
+
+ Complaints, vulnerable customers, complex sales, tricky problems. These are the calls where a good agent makes a real difference, and they're often the ones people find most satisfying. Freeing up time from routine calls means more space to give them proper attention.
+
+### 5. New skills and new roles
+
+ Someone needs to look after the AI agent: review its calls, keep its knowledge up to date and decide what it handles next. That's a great development step for an experienced agent or team leader who knows your callers inside out. Teams that involve their agents in shaping the AI tend to get better results, because the people closest to the calls know exactly what good looks like.
+
+### 6. Fewer out-of-hours backlogs
+
+ Monday morning voicemail is nobody's favourite job. With AI call answering out of hours, many of those calls are dealt with on the spot, and the rest arrive as clear, tidy messages rather than a pile of missed calls to chase.
+
+### Bringing your team with you
+
+ The best results come when agents see AI as help, not a threat. Be open about why you're introducing it, involve your team in choosing the first call types, and share the results as you go. When people see the repetitive calls drop and the queue shorten, they become the strongest supporters of the project.
+
+### Where we can help
+
+ If you'd like to explore how Contact Centre AI could support your team, have a look at our services or get in touch. We'll help you find the calls where AI makes the biggest difference for your callers and your people.
+
+### FAQ
+
+### Will Contact Centre AI replace my agents?
+
+ For most small and mid-sized contact centres, no. It takes on routine, repetitive calls so your agents can focus on the conversations that need a person.
+
+### How do I get my team on board with an AI voice agent?
+
+ Involve them early. Ask which calls they'd most like to hand over, share the plan openly and report back on results.
+
+### Who should manage the AI agent?
+
+ An experienced agent or team leader who knows your calls well, supported by IT for integrations.
+
 ## Blog: Contact Centre AI and automating conversations: build the business case in five steps
 https://talkcx.co.uk/blog/business-case-contact-centre-ai.html (2026-12-03)
 
