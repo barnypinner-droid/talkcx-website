@@ -71,7 +71,7 @@ Q: What happens if I go over my allowance?
 A: Nothing stops working. Extra usage is charged at 10p a token (20p a voice minute, 10p a digital conversation), billed monthly. If you go over regularly, we'll suggest the next package up.
 
 Q: Is there a contract?
-A: Local plans run for 24 months per site with free setup, like a phone contract. A 12-month contract is available with a £295 setup fee. Plans for growing businesses run for 3 years.
+A: Local plans run for 24 months per site, like a phone contract, or 12 months if you prefer. Setup is free on both. Plans for growing businesses run for 3 years.
 
 Q: Can I change package?
 A: Yes. You can move up a package at any time. Moving down is possible at the end of each 12 months of your contract.
@@ -470,7 +470,7 @@ Pricing
 
  Pick a plan and book a 30-minute call. We'll check it fits your business and get you set up.
 
- Extra usage: 10p a token (20p per voice minute, 10p per digital conversation). 10% off each additional site. 12-month option with a £295 setup fee. Prices exclude VAT.
+ Extra usage: 10p a token (20p per voice minute, 10p per digital conversation). 10% off each additional site. 12-month option also available, with free setup. Prices exclude VAT.
 
  Small and medium businesses
 
@@ -596,7 +596,7 @@ Nothing stops working. Extra usage is charged at 10p a token (20p a voice minute
 Yes. You can move up a package at any time. Moving down is possible at the end of each 12 months of your contract.
 
 ### Is there a setup fee?
-Setup is free on 24-month local packages and on 3-year plans signed within 3 months of starting pay as you go. A 12-month local contract has a £295 setup fee.
+No. Setup is free on all local packages, whether you choose 12 or 24 months, and on 3-year plans signed within 3 months of starting pay as you go.
 
 ### Which AI does TalkCX use?
 Our voice and digital agents run on PolyAI, and TalkCX is an official PolyAI reseller partner. We design, set up and support the agent for you.
@@ -1124,7 +1124,7 @@ Local business plan
 ### Out of Hours: common questions
 
 ### Is there a contract?
-Yes, 24 months per site with free setup, like a phone contract. A 12-month contract is available with a £295 setup fee.
+Yes, 24 months per site, like a phone contract, or 12 months if you prefer. Setup is free on both.
 
 ### What if I use more than my allowance?
 It keeps working. Extra use is 10p a token (20p per voice minute, 10p per digital conversation), billed monthly. If it happens often, we'll suggest a bigger package.
@@ -1221,7 +1221,7 @@ Local business plan
 ### In-House: common questions
 
 ### Is there a contract?
-Yes, 24 months per site with free setup, like a phone contract. A 12-month contract is available with a £295 setup fee.
+Yes, 24 months per site, like a phone contract, or 12 months if you prefer. Setup is free on both.
 
 ### What if I use more than my allowance?
 It keeps working. Extra use is 10p a token (20p per voice minute, 10p per digital conversation), billed monthly. If it happens often, we'll suggest a bigger package.
@@ -1318,7 +1318,7 @@ Local business plan
 ### Connected: common questions
 
 ### Is there a contract?
-Yes, 24 months per site with free setup, like a phone contract. A 12-month contract is available with a £295 setup fee.
+Yes, 24 months per site, like a phone contract, or 12 months if you prefer. Setup is free on both.
 
 ### What if I use more than my allowance?
 It keeps working. Extra use is 10p a token (20p per voice minute, 10p per digital conversation), billed monthly. If it happens often, we'll suggest a bigger package.
