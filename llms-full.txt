@@ -92,6 +92,301 @@ Q: Can you join a project that's already late?
 A: Yes. We'll start with a quick review of where things stand.
 
 
+## Page: https://talkcx.co.uk/contact-centre-ai-cost.html
+
+Contact Centre AI pricing
+
+### How much does an AI voice agent cost for a UK contact centre?
+
+ Last updated 8 December 2026 · Barny Pinner, TalkCX
+
+ Short answer
+
+ With TalkCX, an AI voice agent for a UK contact centre costs from £625 a month on a 3-year plan, which includes 75,000 tokens a year (up to 37,500 minutes of AI voice calls). Larger plans run to £5,000 a month for 600,000 tokens a year. Pay as you go is 20p per voice minute or 10p per digital conversation, with no minimum. Single-site local businesses start at £100 a month. Prices exclude VAT.
+
+### Contact Centre AI plans and prices
+
+ Plans are measured in tokens. One token covers 30 seconds of an AI voice call or one digital conversation (website chat, WhatsApp or SMS), so a voice minute uses 2 tokens. You can spend your tokens on calls, chat or any mix. The table assumes an average AI call of 3 minutes, which uses 6 tokens.
+
+ PlanPriceTokens a yearMax voice minutes a year3-minute calls a year
+
+ Pay as you go10p a tokenNo minimum20p a minute60p a call
+ Panther£625 a month75,00037,50012,500
+ Jaguar£1,250 a month150,00075,00025,000
+ Tiger£2,500 a month300,000150,00050,000
+ Lion£5,000 a month600,000300,000100,000
+ EnterpriseOn request1.2 million and up600,000 and up200,000 and up
+
+ Panther, Jaguar, Tiger and Lion are 3-year plans billed monthly. Every plan and pay as you go works out at the same rate: 10p a token, which is 20p per AI voice minute. A 90-second order status call costs 30p and a 3-minute call costs 60p. Extra usage above your allowance is charged at the same 10p a token, and nothing stops working.
+
+### Prices for single-site and local businesses
+
+ If you run one site with a small front desk rather than a contact centre, local plans are priced per site per month on a 24-month contract with free setup:
+
+- Out of Hours: £100 a month, 800 tokens (up to 400 voice minutes) a month.
+
+- In-House: £200 a month, 1,600 tokens (up to 800 voice minutes) a month.
+
+- Connected: £250 a month, 1,800 tokens (up to 900 voice minutes) a month, connected to your booking system.
+
+ Each extra site is 10% off. A 12-month contract is available with a £295 setup fee.
+
+### How to estimate the right plan for your contact centre
+
+ You only need three numbers: how many calls a month you'd like the AI to handle, how long those calls last, and whether you'll also use digital channels.
+
+- Multiply the calls a month by the average call length in minutes.
+
+- Multiply the minutes by 2 to get tokens, then by 12 for a year.
+
+- Pick the plan with the allowance just above that figure.
+
+ Worked example: 2,000 calls a month at 2.5 minutes is 5,000 voice minutes, or 10,000 tokens a month. That's 120,000 tokens a year, which fits the Jaguar plan (150,000 tokens) at £1,250 a month, leaving 30,000 tokens for growth or webchat.
+
+ The pricing page has a slider that does this for you.
+
+### How it compares with your current cost per call
+
+ The fairest comparison is with your own numbers. Divide your team's total monthly cost (salaries, on-costs, licences and overtime) by the number of calls they handle to get your cost per call, then compare it with 20p per AI voice minute for the call types you'd automate. We're happy to work this through with you on a call, and our blog explains how to build the business case in five steps.
+
+### What's included in the price
+
+- An AI voice agent built on PolyAI, designed, set up and supported by TalkCX.
+
+- Voice, website chat, WhatsApp and SMS from the same token allowance.
+
+- Transfers to your team, passing the caller's details along, when a call needs a person.
+
+- Free installation on 3-year plans signed within 3 months of starting pay as you go.
+
+- Move up a plan at any time.
+
+ Connections to your phone system, CRM or booking system are scoped with you before you commit. A managed service, where we run, tune and report on your agents, is an optional extra. Consultancy such as a readiness assessment or vendor selection is scoped separately for each project.
+
+ Questions
+
+### Common questions
+
+### How much does an AI voice agent cost for a UK contact centre?
+With TalkCX, plans for contact centres start at £625 a month on a 3-year plan (75,000 tokens a year, up to 37,500 AI voice minutes) and go up to £5,000 a month (600,000 tokens a year). Pay as you go is 20p per voice minute with no minimum. Prices exclude VAT.
+
+### How much does an AI voice agent cost per minute?
+20p per minute of AI voice, on pay as you go and on every plan. One token covers 30 seconds of voice and costs 10p. A digital conversation on webchat, WhatsApp or SMS is 10p.
+
+### Is there a setup fee?
+Installation is free on 3-year plans signed within 3 months of starting pay as you go, and on 24-month local plans. A 12-month local contract has a £295 setup fee.
+
+### What happens if we go over our allowance?
+Nothing stops working. Extra usage is charged at 10p a token (20p a voice minute, 10p a digital conversation), billed monthly. If it happens regularly, we'll suggest the next plan up.
+
+### Can we start small before committing?
+Yes. Pay as you go has no minimum, so you can start with one call type and move to a plan once you know your volumes.
+
+### Which AI platform does TalkCX use?
+PolyAI. TalkCX is an official PolyAI reseller partner and designs, sets up and supports the agent for you.
+
+### Do prices include VAT?
+No. All prices exclude VAT.
+
+### Useful next steps
+
+- Contact Centre AI pricing and plans →
+- How long an AI voice agent takes to deploy →
+- Blog: build the business case in five steps →
+- Contact Centre AI FAQ →
+- AI receptionist for UK dental practices →
+
+### Want a price for your own calls?
+
+ Book a free 30-minute call. We'll look at your call volumes and tell you which plan fits, or whether AI fits at all.
+
+ Book a call
+
+## Page: https://talkcx.co.uk/ai-voice-agent-deployment-time.html
+
+Deployment
+
+### How long does it take to deploy an AI voice agent in a call centre?
+
+ Last updated 8 December 2026 · Barny Pinner, TalkCX
+
+ Short answer
+
+ A typical TalkCX AI voice agent deployment in a contact centre takes around 10 weeks from kick-off to go-live, followed by about 2 months of hypercare while the agent is tuned on live calls. A single-site local business, such as a dental practice, can usually go live in 2 to 4 weeks. Integrations with your CRM or booking system and your internal sign-offs are what most often change the timeline.
+
+### A typical 10-week plan for an AI call centre agent
+
+ This is the delivery plan we use for PolyAI voice agents in contact centres. Each phase has a named owner on your side and ours, so nothing waits on an unanswered email.
+
+ WhenPhaseWhat happens
+
+ Week 1Kick-offAgree goals, the first call types, success measures and who signs off what.
+ Weeks 1 to 2DiscoveryListen to call recordings, map call flows, agree hand-off rules and list the systems the agent needs.
+ Weeks 2 to 3Voice and personaChoose the voice, greeting, tone and how the agent says it's an AI.
+ Weeks 3 to 7Build and integrationsBuild the agent on PolyAI, connect your CRM or booking system, and set up the phone connection. Weekly check-ins throughout.
+ Weeks 7 to 9Testing and UATFunctional testing, then your team tests real scenarios and signs off.
+ Week 10Go/no-go and go-liveA final checklist, then live calls. Many teams start with a share of calls or one queue.
+ Months 1 to 2 afterHypercareWe review calls, tune answers and report on results until the agent is settled.
+
+### The fast track for local businesses: 2 to 4 weeks
+
+ A single site with a small front desk needs far less. We set up the agent with your opening times, common questions and hand-off rules, you forward calls from your existing number, and it's live. On the Connected plan we also check and connect your booking system, which is usually what decides whether it's closer to 2 weeks or 4.
+
+### What speeds a deployment up
+
+- Starting with two or three call types. A focused first phase goes live sooner and gives you clear results to build on.
+
+- Call recordings and reports early. They show how customers really ask, which shortens discovery.
+
+- One decision maker. Someone who can sign off the persona, hand-off rules and go-live.
+
+- Systems access sorted up front. API access and test accounts for your CRM or booking system.
+
+### What usually slows it down
+
+- Integrations with older systems that have no API, or that need a supplier to enable access.
+
+- Phone system changes that sit in a supplier's queue.
+
+- Security, data protection or procurement reviews that start late. Starting them at kick-off avoids most of the delay.
+
+- Adding new call types mid-build. It's better to go live with the first set and add more afterwards.
+
+ For more on getting it right first time, read our top tips for deploying voice AI.
+
+ Questions
+
+### Common questions
+
+### How long does it take to deploy an AI voice agent in a call centre?
+Around 10 weeks from kick-off to go-live for a typical contact centre deployment with TalkCX, followed by about 2 months of hypercare while the agent is tuned on live calls.
+
+### How quickly can a small business get an AI receptionist live?
+Usually 2 to 4 weeks for a single site. Connecting a booking system is what most often decides whether it's nearer 2 weeks or 4.
+
+### What do you need from us to get started?
+Access to call reports or recordings, an hour or two with a few team members, and someone who knows your systems.
+
+### Can we start with one call type?
+Yes, and we recommend it. Two or three call types is plenty for a first phase. You can add more after go-live.
+
+### Do we need our IT team?
+Only for access. We set up the integrations and work with your IT team or phone supplier, so we just need someone who knows your systems.
+
+### What happens after go-live?
+About 2 months of hypercare: we review calls, tune the agent and report on results. Ongoing support and growth packages are available after that.
+
+### Useful next steps
+
+- PolyAI Reseller and Delivery →
+- How much an AI voice agent costs for a UK contact centre →
+- Blog: top tips for deploying voice AI →
+- Ongoing Support and managed service →
+- Contact Centre AI FAQ →
+
+### Want a price for your own calls?
+
+ Book a free 30-minute call. We'll look at your call volumes and tell you which plan fits, or whether AI fits at all.
+
+ Book a call
+
+## Page: https://talkcx.co.uk/ai-receptionist-dental-practices.html
+
+Dental practices
+
+### Can AI answer phone calls for a dental practice in the UK?
+
+ Last updated 8 December 2026 · Barny Pinner, TalkCX
+
+ Short answer
+
+ Yes. An AI receptionist can answer a UK dental practice's calls around the clock, take patient details, answer common questions, pass urgent calls to your team and, when it's connected to your practice system, book, move and cancel appointments. With TalkCX it costs £100 to £250 a month per practice on a 24-month plan with free setup, runs on PolyAI, and is usually live in 2 to 4 weeks. Prices exclude VAT.
+
+### What an AI receptionist does for a dental practice
+
+- Answers every call, including lunchtimes, evenings, weekends and when the front desk is busy.
+
+- Tells callers it's an AI assistant, and puts them through to a person when they ask.
+
+- Answers common questions: opening times, prices, parking, new patient registration, NHS or private.
+
+- Takes the caller's details and reason for calling, and sends your team a summary.
+
+- Follows your rules for dental emergencies, for example giving your out-of-hours emergency arrangements or NHS 111.
+
+- Books, moves and cancels appointments in your practice management system on the Connected plan.
+
+- Answers website chat, WhatsApp and SMS from the same allowance.
+
+### Prices for dental practices
+
+ PlanPrice per practiceAllowance a monthBest for
+
+ Out of Hours£100 a month800 tokens, up to 400 voice minutesPractices that miss calls when closed
+ In-House£200 a month1,600 tokens, up to 800 voice minutesOverflow when reception is busy, plus out of hours
+ Connected£250 a month1,800 tokens, up to 900 voice minutesBooking, moving and cancelling appointments
+
+ All three are 24-month contracts with free setup. A 12-month contract is available with a £295 setup fee. Groups get 10% off each additional practice. Extra usage is 20p per voice minute. One token covers 30 seconds of a call or one digital conversation.
+
+### What to look for in an AI receptionist for a UK dental practice
+
+ Whichever provider you choose, these are the things worth checking:
+
+- It sounds natural and says it's an AI. Patients should know who they're talking to and be able to reach a person.
+
+- It works with your practice management system. Booking needs a real connection, not a message for someone to re-key. We check your system before you sign.
+
+- Emergencies follow your rules. You decide what counts as urgent and where those callers go.
+
+- Data protection is covered. Ask for a data processing agreement and what's recorded and kept. We sign one with every practice.
+
+- A clear monthly price. Know what's included, what extra calls cost and how long the contract runs.
+
+- A UK partner who sets it up and supports it. Someone to tune it when your hours, prices or team change.
+
+### Keep your number, start in weeks
+
+ You keep your existing practice number and forward calls to the AI when you want it to answer: out of hours, when the lines are busy, or all the time. Most practices are live in 2 to 4 weeks. Read more about what happens to the calls your practice misses.
+
+ Questions
+
+### Common questions
+
+### Can AI answer phone calls for a dental practice in the UK?
+Yes. An AI receptionist can answer calls 24/7, take patient details, answer common questions, route urgent calls and, when connected to your practice system, book appointments. TalkCX plans cost £100 to £250 a month per practice.
+
+### How much does an AI receptionist cost for a dental practice?
+With TalkCX, £100 a month for out of hours, £200 a month for an AI receptionist alongside your team, or £250 a month including appointment booking, per practice on a 24-month plan with free setup. Prices exclude VAT.
+
+### Can the AI book dental appointments?
+Yes, on the Connected plan. It books, moves and cancels appointments in your practice management system. It works with many practice and booking systems, and we check yours before you sign.
+
+### Will patients know they're speaking to an AI?
+Yes. The agent says it's an AI assistant at the start of the call, and patients can ask for a person.
+
+### How does it handle dental emergencies?
+It follows your rules. You decide what counts as urgent, and the agent transfers the call, gives your out-of-hours emergency arrangements or points the caller to NHS 111.
+
+### Do we keep our practice phone number?
+Yes. You forward calls from your existing number when you want the AI to answer.
+
+### How long does it take to set up?
+Most practices are live in 2 to 4 weeks. Connecting a booking system is what usually decides how long it takes.
+
+### Useful next steps
+
+- Connected AI booking agent, £250 a month →
+- Out of Hours plan, £100 a month →
+- Blog: what happens to the calls your practice misses →
+- How long an AI voice agent takes to deploy →
+- Contact Centre AI pricing and plans →
+
+### Want a price for your own calls?
+
+ Book a free 30-minute call. We'll look at your call volumes and tell you which plan fits, or whether AI fits at all.
+
+ Book a call
+
 ## Page: https://talkcx.co.uk/pricing.html
 
 Pricing
@@ -309,7 +604,7 @@ Our voice and digital agents run on PolyAI, and TalkCX is an official PolyAI res
 ### Do prices include VAT?
 No. All prices exclude VAT.
 
- More questions about the service itself? See our services above or blog.
+ More questions? See what an AI voice agent costs for a contact centre, how long deployment takes, AI receptionists for dental practices, our services above or the blog.
 
 ### Not sure which package fits?
 

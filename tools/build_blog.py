@@ -23,7 +23,7 @@ import datetime, html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://talkcx.co.uk"
 BOOK = "https://calendar.app.google/L8kcdCoEQL7EJN2VA"
-STATIC_PAGES = ["", "about.html", "pricing.html", "faq.html", "out-of-hours-ai-call-answering.html", "in-house-ai-receptionist.html", "connected-ai-booking-agent.html", "ai-readiness-assessment.html", "vendor-selection-rfp.html", "conversational-ai-design.html", "deployment-assurance.html", "polyai-reseller.html", "ongoing-support.html", "insights.html", "partners.html",
+STATIC_PAGES = ["", "about.html", "pricing.html", "faq.html", "contact-centre-ai-cost.html", "ai-voice-agent-deployment-time.html", "ai-receptionist-dental-practices.html", "out-of-hours-ai-call-answering.html", "in-house-ai-receptionist.html", "connected-ai-booking-agent.html", "ai-readiness-assessment.html", "vendor-selection-rfp.html", "conversational-ai-design.html", "deployment-assurance.html", "polyai-reseller.html", "ongoing-support.html", "insights.html", "partners.html",
                 "contact.html", "privacy.html", "terms.html"]  # msa/dpa stay unlisted
 
 def head(title, description, canonical, extra=""):
@@ -131,6 +131,9 @@ CTA = f"""
 # Internal links shown under each post (SEO task 13). Keys are post slugs; "default" covers new posts.
 PAGE_LINKS = {
     "pricing.html": "Contact Centre AI pricing and plans",
+    "contact-centre-ai-cost.html": "How much an AI voice agent costs for a UK contact centre",
+    "ai-voice-agent-deployment-time.html": "How long an AI voice agent takes to deploy",
+    "ai-receptionist-dental-practices.html": "AI receptionist for UK dental practices",
     "faq.html": "Contact Centre AI FAQ",
     "ai-readiness-assessment.html": "AI Readiness Assessment",
     "vendor-selection-rfp.html": "Vendor Selection and RFP",
@@ -143,12 +146,14 @@ PAGE_LINKS = {
     "contact.html": "Contact us",
 }
 RELATED = {
-    "dental-practice-missed-calls": ["out-of-hours-ai-call-answering.html", "connected-ai-booking-agent.html", "pricing.html", "contact.html"],
+    "dental-practice-missed-calls": ["ai-receptionist-dental-practices.html", "out-of-hours-ai-call-answering.html", "connected-ai-booking-agent.html", "contact.html"],
     "questions-before-buying-ai-voice-agent": ["vendor-selection-rfp.html", "ai-readiness-assessment.html", "faq.html", "contact.html"],
-    "small-contact-centre-voice-ai": ["ai-readiness-assessment.html", "pricing.html", "faq.html", "contact.html"],
+    "small-contact-centre-voice-ai": ["contact-centre-ai-cost.html", "ai-voice-agent-deployment-time.html", "pricing.html", "contact.html"],
     "talkcx-avant-partnership": ["partners.html", "vendor-selection-rfp.html", "pricing.html", "contact.html"],
     "choosing-contact-centre-ai-partner-uk": ["polyai-reseller.html", "vendor-selection-rfp.html", "faq.html", "contact.html"],
-    "default": ["pricing.html", "ai-readiness-assessment.html", "faq.html", "contact.html"],
+    "top-tips-deploying-voice-ai": ["ai-voice-agent-deployment-time.html", "polyai-reseller.html", "contact-centre-ai-cost.html", "contact.html"],
+    "business-case-contact-centre-ai": ["contact-centre-ai-cost.html", "pricing.html", "ai-readiness-assessment.html", "contact.html"],
+    "default": ["contact-centre-ai-cost.html", "pricing.html", "faq.html", "contact.html"],
 }
 
 def related_block(slug):
@@ -294,7 +299,8 @@ def build_llms(posts):
     faq = (ROOT / "faq.html").read_text()
     for q, a in re.findall(r'<div class="card faq-item"><h3>(.*?)</h3><p>(.*?)</p></div>', faq):
         parts.append(f"Q: {_text(q)}\nA: {_text(a)}\n")
-    for page in ["pricing.html", "ai-readiness-assessment.html", "vendor-selection-rfp.html", "conversational-ai-design.html",
+    for page in ["contact-centre-ai-cost.html", "ai-voice-agent-deployment-time.html", "ai-receptionist-dental-practices.html",
+                 "pricing.html", "ai-readiness-assessment.html", "vendor-selection-rfp.html", "conversational-ai-design.html",
                  "deployment-assurance.html", "polyai-reseller.html", "ongoing-support.html",
                  "out-of-hours-ai-call-answering.html", "in-house-ai-receptionist.html", "connected-ai-booking-agent.html"]:
         src = (ROOT / page).read_text()
