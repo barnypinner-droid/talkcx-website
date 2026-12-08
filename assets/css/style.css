@@ -836,3 +836,15 @@ a.service-card.service-link:hover .svc-more { text-decoration: underline; }
   .call-status { display: none; }
   .call-transcript .msg { max-width: 92%; font-size: 0.88rem; }
 }
+
+/* ---------- Answer pages (answer-first pages for search) ---------- */
+.answer-box { margin: 0 0 28px; padding: 20px 24px; border-left: 4px solid var(--neon-pink); border-radius: 10px; background: rgba(245, 39, 137, 0.08); }
+.answer-box p { margin-bottom: 0 !important; color: var(--text); }
+.answer-box .answer-label { font-size: 0.78rem !important; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--neon-yellow); margin-bottom: 6px !important; }
+.answer-table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+.answer-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.answer-table th, .answer-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(183, 196, 224, 0.18); vertical-align: top; }
+.answer-table th { color: var(--neon-yellow); font-weight: 700; }
+.answer-table td:nth-child(2) { white-space: nowrap; }
+.answer-table td { color: var(--text-dim); }
+.answer-table td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }

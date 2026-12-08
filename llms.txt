@@ -12,7 +12,10 @@ TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: i
 
 - [Home](https://talkcx.co.uk/): Overview of TalkCX, Contact Centre AI consultancy for UK contact centres.
 - [About](https://talkcx.co.uk/about.html): Background, track record and values.
-- [Pricing](https://talkcx.co.uk/pricing.html): Contact Centre AI pricing: local business plans, 3-year plans for growing businesses and contact centres, a token calculator, and the six services with prices.
+- [Pricing](https://talkcx.co.uk/pricing.html): Contact Centre AI pricing: local business plans, 3-year plans for growing businesses and contact centres, a token calculator, and the six services (scoped per project).
+- [How much does an AI voice agent cost for a UK contact centre?](https://talkcx.co.uk/contact-centre-ai-cost.html): From £625 a month on a 3-year plan or 20p per voice minute pay as you go, with plan table and worked examples.
+- [How long does it take to deploy an AI voice agent in a call centre?](https://talkcx.co.uk/ai-voice-agent-deployment-time.html): About 10 weeks to go-live plus 2 months of hypercare; 2 to 4 weeks for a local business.
+- [Can AI answer phone calls for a dental practice in the UK?](https://talkcx.co.uk/ai-receptionist-dental-practices.html): Yes; AI receptionist for UK dental practices from £100 to £250 a month per practice.
 - [FAQ](https://talkcx.co.uk/faq.html): Answers on cost, tokens, contracts, handing calls to people, PolyAI and how TalkCX works.
 - [Out of Hours plan](https://talkcx.co.uk/out-of-hours-ai-call-answering.html): AI call answering when you're closed, £100 a month per site.
 - [In-House plan](https://talkcx.co.uk/in-house-ai-receptionist.html): AI receptionist working alongside your team, £200 a month per site.
