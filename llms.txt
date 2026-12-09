@@ -27,11 +27,12 @@ TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: i
 - [PolyAI Reseller and Delivery](https://talkcx.co.uk/polyai-reseller.html): Included in your plan.
 - [Ongoing Support and Growth](https://talkcx.co.uk/ongoing-support.html): Managed service, retained monthly.
 - [Insights](https://talkcx.co.uk/insights.html): Industry research on Contact Centre AI and conversational AI in customer service, with sources.
-- [Partners](https://talkcx.co.uk/partners.html): PolyAI, Avant Communications, Heyy, SystemsX (AI quality assurance and coaching) and Casey Business Solution.
+- [Partners](https://talkcx.co.uk/partners.html): PolyAI, Avant Communications and Casey Business Solution.
 - [Contact](https://talkcx.co.uk/contact.html): How to get in touch or book a free call.
 
 ## Blog
 
+- [TalkCX has partnered with SystemsX: AI quality assurance and coaching for your whole team](https://talkcx.co.uk/blog/talkcx-systemsx-partnership.html): TalkCX is now a partner of SystemsX, the Cardiff-based AI ecosystem for contact centres. Here's how AI quality assurance and coaching fit alongside AI voice agents.
 - [How Contact Centre AI makes your agents' jobs better](https://talkcx.co.uk/blog/contact-centre-ai-better-agent-jobs.html): Contact Centre AI isn't just for callers. How an AI voice agent takes repetitive calls off your team, cuts pressure at peak and gives your agents more of the work they enjoy.
 - [Contact Centre AI and automating conversations: build the business case in five steps](https://talkcx.co.uk/blog/business-case-contact-centre-ai.html): A five-step way for UK contact centres to build the business case for Contact Centre AI and automating conversations: the calls to start with, the numbers to gather, cost of sale and bookings, and how to measure success.
 - [Top tips for deploying voice AI in your contact centre](https://talkcx.co.uk/blog/top-tips-deploying-voice-ai.html): Practical tips for deploying voice AI in a UK contact centre: which calls to start with, who should own it, how to connect it to your systems and how to measure success.
