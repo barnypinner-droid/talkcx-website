@@ -1335,6 +1335,59 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: TalkCX has partnered with SystemsX: AI quality assurance and coaching for your whole team
+https://talkcx.co.uk/blog/talkcx-systemsx-partnership.html (2026-12-09)
+
+I'm pleased to say TalkCX is now a partner of SystemsX, the Cardiff-based company behind a connected AI ecosystem for contact centres.
+
+ Most of my work so far has been about AI voice agents: helping contact centres hand routine calls to an agent built on PolyAI. SystemsX covers the other half of the picture, which is the quality and coaching of everyone else taking your calls.
+
+### Why quality matters more once AI arrives
+
+ When an AI agent takes on the routine calls, the calls left for your people change. They're longer, more complicated and often more emotional. The customer has already tried to sort it themselves, or the problem simply needs a person.
+
+ That makes quality assurance and coaching more important, not less. But most QA teams only have time to review a small sample of calls each month. You end up making decisions about your whole operation from a handful of conversations.
+
+### What SystemsX does
+
+ SystemsX brings several AI products together. The ones I expect most contact centres to start with are:
+
+- Sense scores every call, email and chat against your own quality and compliance standards, not a generic framework. You see all of your conversations, not a monthly sample.
+
+- Coach lets new starters practise conversations before they take their first real call.
+
+- Knowledge gives every team member, and every AI agent, the same trusted answer from one governed knowledge base.
+
+- Intelligence builds lasting customer profiles from what customers tell you, so context isn't lost between conversations.
+
+ It connects to the platforms many contact centres already run, including Genesys, RingCentral, NICE, Mitel, Salesforce and HubSpot, so there's no big migration project to get started.
+
+### How it fits with AI voice agents
+
+ I see the two working well side by side:
+
+- AI voice agents answer the routine calls quickly, at any hour.
+
+- SystemsX helps you understand and improve the conversations your people handle, and gets new starters ready faster.
+
+ Together they cover both sides of the contact centre: the calls AI can take, and the team handling the ones it can't.
+
+### What it means for you
+
+- A fuller picture of quality. Every conversation scored, not just the few a team leader has time for.
+
+- Faster onboarding. New starters can practise before they go live.
+
+- One point of contact. You deal with me, whether you're looking at voice AI, quality and coaching, or both.
+
+- Honest advice. If you don't need it, I'll tell you. Some contact centres are better off fixing a process before adding another tool.
+
+### What doesn't change
+
+ Every conversation with TalkCX still starts with your calls, your customers and your team. SystemsX is one more option I can bring in when quality, compliance or coaching is the problem you're trying to solve.
+
+ If you'd like to see what Sense finds in your own calls, or you're thinking about how AI fits across your whole contact centre, I'd be happy to talk it through.
+
 ## Blog: How Contact Centre AI makes your agents' jobs better
 https://talkcx.co.uk/blog/contact-centre-ai-better-agent-jobs.html (2026-12-07)
 
