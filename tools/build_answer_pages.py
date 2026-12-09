@@ -66,7 +66,7 @@ ANSWER_PAGES = [
         <li><a href="in-house-ai-receptionist.html">In-House</a>: £200 a month, 1,600 tokens (up to 800 voice minutes) a month.</li>
         <li><a href="connected-ai-booking-agent.html">Connected</a>: £250 a month, 1,800 tokens (up to 900 voice minutes) a month, connected to your booking system.</li>
       </ul>
-      <p>Each extra site is 10% off. A 12-month contract is available with a £295 setup fee.</p>
+      <p>Prices are per site. A 12-month contract is also available, with free setup.</p>
 
       <h2>How to estimate the right plan for your contact centre</h2>
       <p>You only need three numbers: how many calls a month you'd like the AI to handle, how long those calls last, and whether you'll also use digital channels.</p>
@@ -97,7 +97,7 @@ ANSWER_PAGES = [
             ("How much does an AI voice agent cost per minute?",
              "20p per minute of AI voice, on pay as you go and on every plan. One token covers 30 seconds of voice and costs 10p. A digital conversation on webchat, WhatsApp or SMS is 10p."),
             ("Is there a setup fee?",
-             "Installation is free on 3-year plans signed within 3 months of starting pay as you go, and on 24-month local plans. A 12-month local contract has a £295 setup fee."),
+             "Installation is free on 3-year plans signed within 3 months of starting pay as you go, and on all local plans, whether you choose 12 or 24 months."),
             ("What happens if we go over our allowance?",
              "Nothing stops working. Extra usage is charged at 10p a token (20p a voice minute, 10p a digital conversation), billed monthly. If it happens regularly, we'll suggest the next plan up."),
             ("Can we start small before committing?",
@@ -202,7 +202,7 @@ ANSWER_PAGES = [
         </tbody>
       </table>
       </div>
-      <p>All three are 24-month contracts with free setup. A 12-month contract is available with a £295 setup fee. Groups get 10% off each additional practice. Extra usage is 20p per voice minute. One token covers 30 seconds of a call or one digital conversation.</p>
+      <p>All three are 24-month contracts with free setup. A 12-month contract is also available, with free setup. Prices are per practice. Extra usage is 20p per voice minute. One token covers 30 seconds of a call or one digital conversation.</p>
 
       <h2>What to look for in an AI receptionist for a UK dental practice</h2>
       <p>Whichever provider you choose, these are the things worth checking:</p>

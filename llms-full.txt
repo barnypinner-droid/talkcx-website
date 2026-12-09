@@ -129,7 +129,7 @@ Contact Centre AI pricing
 
 - Connected: £250 a month, 1,800 tokens (up to 900 voice minutes) a month, connected to your booking system.
 
- Each extra site is 10% off. A 12-month contract is available with a £295 setup fee.
+ Prices are per site. A 12-month contract is also available, with free setup.
 
 ### How to estimate the right plan for your contact centre
 
@@ -174,7 +174,7 @@ With TalkCX, plans for contact centres start at £625 a month on a 3-year plan (
 20p per minute of AI voice, on pay as you go and on every plan. One token covers 30 seconds of voice and costs 10p. A digital conversation on webchat, WhatsApp or SMS is 10p.
 
 ### Is there a setup fee?
-Installation is free on 3-year plans signed within 3 months of starting pay as you go, and on 24-month local plans. A 12-month local contract has a £295 setup fee.
+Installation is free on 3-year plans signed within 3 months of starting pay as you go, and on all local plans, whether you choose 12 or 24 months.
 
 ### What happens if we go over our allowance?
 Nothing stops working. Extra usage is charged at 10p a token (20p a voice minute, 10p a digital conversation), billed monthly. If it happens regularly, we'll suggest the next plan up.
@@ -326,7 +326,7 @@ Dental practices
  In-House£200 a month1,600 tokens, up to 800 voice minutesOverflow when reception is busy, plus out of hours
  Connected£250 a month1,800 tokens, up to 900 voice minutesBooking, moving and cancelling appointments
 
- All three are 24-month contracts with free setup. A 12-month contract is available with a £295 setup fee. Groups get 10% off each additional practice. Extra usage is 20p per voice minute. One token covers 30 seconds of a call or one digital conversation.
+ All three are 24-month contracts with free setup. A 12-month contract is also available, with free setup. Prices are per practice. Extra usage is 20p per voice minute. One token covers 30 seconds of a call or one digital conversation.
 
 ### What to look for in an AI receptionist for a UK dental practice
 
@@ -470,7 +470,7 @@ Pricing
 
  Pick a plan and book a 30-minute call. We'll check it fits your business and get you set up.
 
- Extra usage: 10p a token (20p per voice minute, 10p per digital conversation). 10% off each additional site. 12-month option also available, with free setup. Prices exclude VAT.
+ Extra usage: 10p a token (20p per voice minute, 10p per digital conversation). 12-month option also available, with free setup. Prices exclude VAT.
 
  Small and medium businesses
 
@@ -1084,8 +1084,6 @@ Local business plan
 
 - Extra use: 10p a token (20p a voice minute, 10p a conversation)
 
-- 10% off each additional site
-
  Book a call
 
  Prices exclude VAT. Who it's for: Dental practices, clinics, salons, trades and other local businesses that miss calls when the doors are shut.
@@ -1181,8 +1179,6 @@ Local business plan
 
 - Extra use: 10p a token (20p a voice minute, 10p a conversation)
 
-- 10% off each additional site
-
  Book a call
 
  Prices exclude VAT. Who it's for: Local businesses whose front desk is stretched at busy times and who want every call answered, day and night.
@@ -1277,8 +1273,6 @@ Local business plan
 - 24-month contract, free setup
 
 - Extra use: 10p a token (20p a voice minute, 10p a conversation)
-
-- 10% off each additional site
 
  Book a call
 
