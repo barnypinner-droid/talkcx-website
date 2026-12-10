@@ -1335,6 +1335,83 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: Your 2027 Contact Centre AI roadmap: a simple quarter-by-quarter plan
+https://talkcx.co.uk/blog/contact-centre-ai-roadmap-2027.html (2026-12-10)
+
+The end of the year is a great time to plan. If 2027 is the year you bring Contact Centre AI into your team, a simple roadmap makes it far easier to get going, keep momentum and show results. You don't need a big transformation programme. A clear plan, one quarter at a time, works brilliantly for small and mid-sized UK contact centres.
+
+ Here's a roadmap you can adapt for your own team.
+
+### Q1: Plan and choose your first calls
+
+- Gather your numbers. Call volumes by hour and day, wait times, abandoned and out-of-hours calls, and a rough split of why people call.
+
+- Pick two or three call types. High volume, predictable and easy to finish without a person, such as order status, appointment changes or out-of-hours messages.
+
+- Build the business case. Time back for your team, fewer missed calls, more sales or bookings, and the full cost. Our guide to building the business case walks through it step by step.
+
+- Choose your partner and platform. Look for an AI voice agent that handles real, messy calls well and connects to your systems.
+
+- Name an owner. A team leader or experienced agent who will look after the AI agent day to day.
+
+### Q2: Build, test and launch your AI voice agent
+
+- Design the conversations. Write them like your best agents talk, with a clear, friendly greeting and a smooth route to a person.
+
+- Connect one system. Your CRM, booking or order system, so the AI can actually complete tasks.
+
+- Test with real calls. Interruptions, accents, bad lines and people who change their minds.
+
+- Go live on a small share of calls. Listen closely, adjust quickly, then widen.
+
+### Q3: Learn, improve and add the next call types
+
+- Review every month. Calls fully handled, handovers, caller feedback and the questions the AI couldn't answer.
+
+- Close the gaps. A good AI agent flags what it doesn't know, so you can keep improving it.
+
+- Add new call types. Once the first ones are working well, pick the next two or three.
+
+- Share the wins with your team. Fewer repetitive calls and calmer peaks build support fast.
+
+### Q4: Get ready for peak and plan 2028
+
+- Prepare for your busiest season. Update the AI agent's knowledge for seasonal questions, opening hours and offers.
+
+- Let AI take the peak strain. Routine calls answered straight away, out-of-hours covered, and your team focused on the calls that need them.
+
+- Measure the year. Compare against your Q1 numbers and share the results with the business.
+
+- Plan the next step. More call types, more channels, or deeper integrations.
+
+### Tips to keep your roadmap on track
+
+- Start small and grow. Two or three call types done well beat ten done badly.
+
+- Keep your team involved from day one.
+
+- Agree your success measures before you start, and look at them every month.
+
+- Treat the AI agent as part of the team, with a clear job and someone looking after it.
+
+### Where we can help
+
+ If you'd like help shaping your 2027 roadmap, choosing your first call types or working out the return on investment, have a look at our services or get in touch. I've also built an ROI tool that turns your numbers into a clear business case, and I'm happy to take you through it.
+
+### FAQ
+
+### How long does it take to roll out Contact Centre AI?
+
+ For a first phase covering two or three call types, plan for a few months from planning to launch, including testing with real callers.
+
+### When should we start planning for 2027?
+
+ Now is ideal. Use the quiet weeks around Christmas to gather your numbers and pick your first call types, ready to start in January.
+
+### Do we need to replace our phone system first?
+
+ Usually not. Most AI voice agents can work alongside your current system, as long as calls can be routed to it and transferred back.
+
 ## Blog: TalkCX has partnered with SystemsX: AI quality assurance and coaching for your whole team
 https://talkcx.co.uk/blog/talkcx-systemsx-partnership.html (2026-12-09)
 
