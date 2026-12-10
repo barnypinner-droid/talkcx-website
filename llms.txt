@@ -32,7 +32,7 @@ TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: i
 
 ## Blog
 
-- [Your 2027 Contact Centre AI roadmap: a simple quarter-by-quarter plan](https://talkcx.co.uk/blog/contact-centre-ai-roadmap-2027.html): A practical quarter-by-quarter plan for bringing Contact Centre AI into a UK contact centre in 2027, from choosing your first calls to growing your AI voice agent with confidence.
+- [Your 2027 Contact Centre AI roadmap: how to use AI across your whole contact centre](https://talkcx.co.uk/blog/contact-centre-ai-roadmap-2027.html): A practical 2027 roadmap for using Contact Centre AI across a UK contact centre: AI voice agents, analytics, agent assist, auto summaries, automated customer communications, training and quality management.
 - [TalkCX has partnered with SystemsX: AI quality assurance and coaching for your whole team](https://talkcx.co.uk/blog/talkcx-systemsx-partnership.html): TalkCX is now a partner of SystemsX, the Cardiff-based AI ecosystem for contact centres. Here's how AI quality assurance and coaching fit alongside AI voice agents.
 - [How Contact Centre AI makes your agents' jobs better](https://talkcx.co.uk/blog/contact-centre-ai-better-agent-jobs.html): Contact Centre AI isn't just for callers. How an AI voice agent takes repetitive calls off your team, cuts pressure at peak and gives your agents more of the work they enjoy.
 - [Contact Centre AI and automating conversations: build the business case in five steps](https://talkcx.co.uk/blog/business-case-contact-centre-ai.html): A five-step way for UK contact centres to build the business case for Contact Centre AI and automating conversations: the calls to start with, the numbers to gather, cost of sale and bookings, and how to measure success.

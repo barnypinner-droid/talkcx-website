@@ -1335,82 +1335,106 @@ No. All prices exclude VAT.
 
  Book a call
 
-## Blog: Your 2027 Contact Centre AI roadmap: a simple quarter-by-quarter plan
+## Blog: Your 2027 Contact Centre AI roadmap: how to use AI across your whole contact centre
 https://talkcx.co.uk/blog/contact-centre-ai-roadmap-2027.html (2026-12-10)
 
-The end of the year is a great time to plan. If 2027 is the year you bring Contact Centre AI into your team, a simple roadmap makes it far easier to get going, keep momentum and show results. You don't need a big transformation programme. A clear plan, one quarter at a time, works brilliantly for small and mid-sized UK contact centres.
+When people think about Contact Centre AI, they often picture an AI voice agent answering calls. That's a great place to start, but it's only one part of the picture. Today's AI tools can help at almost every step of a contact centre's day: understanding why customers call, supporting agents live on the call, writing up notes, keeping customers informed, training new starters and checking quality.
 
- Here's a roadmap you can adapt for your own team.
+ The end of the year is the perfect time to plan. Here's how AI can improve your whole contact centre in 2027, and a simple quarter-by-quarter roadmap to get there.
 
-### Q1: Plan and choose your first calls
+### Seven ways AI can improve your contact centre
 
-- Gather your numbers. Call volumes by hour and day, wait times, abandoned and out-of-hours calls, and a rough split of why people call.
+### 1. Conversation analytics
 
-- Pick two or three call types. High volume, predictable and easy to finish without a person, such as order status, appointment changes or out-of-hours messages.
+ AI can listen to and analyse every call, chat and email, not just a sample. It shows you why customers are getting in touch, which issues are growing, where callers get frustrated and which processes cause repeat contact. That insight is gold for planning, for fixing problems at the source and for deciding where automation will help most.
 
-- Build the business case. Time back for your team, fewer missed calls, more sales or bookings, and the full cost. Our guide to building the business case walks through it step by step.
+### 2. AI voice agents and chat
 
-- Choose your partner and platform. Look for an AI voice agent that handles real, messy calls well and connects to your systems.
+ AI voice agents and chatbots can handle routine enquiries end to end, any time of day: order status, bookings, appointment changes, payments and simple account questions. Callers get an instant answer and your team gets time back for the conversations that need a person.
 
-- Name an owner. A team leader or experienced agent who will look after the AI agent day to day.
+### 3. Agent assist
 
-### Q2: Build, test and launch your AI voice agent
+ During a live call, AI can listen alongside your agent and surface the right knowledge article, suggest next steps, prompt for required wording and flag when a customer may be vulnerable. New agents get up to speed faster and experienced agents spend less time searching for answers.
 
-- Design the conversations. Write them like your best agents talk, with a clear, friendly greeting and a smooth route to a person.
+### 4. Automatic call summaries
 
-- Connect one system. Your CRM, booking or order system, so the AI can actually complete tasks.
+ After-call work adds up. AI can write the call summary, pick out the key details and actions, and update your CRM automatically. Agents move to the next customer sooner, and your records are more consistent.
 
-- Test with real calls. Interruptions, accents, bad lines and people who change their minds.
+### 5. Automated customer communications
 
-- Go live on a small share of calls. Listen closely, adjust quickly, then widen.
+ Many calls happen because customers don't know what's going on. AI can send proactive updates by SMS, email, WhatsApp or outbound voice: appointment reminders, delivery updates, payment reminders and follow-ups after a call. Fewer "where's my...?" calls, and happier customers.
 
-### Q3: Learn, improve and add the next call types
+### 6. Automated training and coaching
 
-- Review every month. Calls fully handled, handovers, caller feedback and the questions the AI couldn't answer.
+ AI can create realistic practice conversations so new starters can rehearse tricky calls before they go live, then give feedback on how they did. It can also spot coaching opportunities from real calls and suggest personalised training for each agent.
 
-- Close the gaps. A good AI agent flags what it doesn't know, so you can keep improving it.
+### 7. Quality management
 
-- Add new call types. Once the first ones are working well, pick the next two or three.
+ Instead of scoring a handful of calls each month, AI can review every interaction against your quality scorecard and compliance rules. Team leaders see trends straight away, coaching is based on the full picture, and issues are caught early.
 
-- Share the wins with your team. Fewer repetitive calls and calmer peaks build support fast.
+### Your 2027 roadmap, quarter by quarter
 
-### Q4: Get ready for peak and plan 2028
+### Q1: Understand and plan
 
-- Prepare for your busiest season. Update the AI agent's knowledge for seasonal questions, opening hours and offers.
+- Switch on conversation analytics, or pull what you have, to see why customers contact you.
 
-- Let AI take the peak strain. Routine calls answered straight away, out-of-hours covered, and your team focused on the calls that need them.
+- Pick your quick wins: automatic call summaries and agent assist are often the fastest to show value.
 
-- Measure the year. Compare against your Q1 numbers and share the results with the business.
+- Choose two or three call types for an AI voice agent and build the business case. Our guide to building the business case walks through it.
 
-- Plan the next step. More call types, more channels, or deeper integrations.
+- Name an owner for your AI programme.
+
+### Q2: Launch your first AI tools
+
+- Roll out auto summaries and agent assist to your team.
+
+- Build, test and launch your AI voice agent on a small share of calls.
+
+- Set up proactive messages for the questions that drive the most calls.
+
+### Q3: Improve quality and skills
+
+- Move to AI-powered quality management across all interactions.
+
+- Introduce AI practice conversations for new starters and targeted coaching for the team.
+
+- Add the next call types to your AI voice agent, guided by your analytics.
+
+### Q4: Scale up for peak and plan 2028
+
+- Use analytics to forecast your busiest weeks and update your AI agent and proactive messages for them.
+
+- Let AI take the routine strain while your team focuses on the calls that need them.
+
+- Measure the year against your Q1 numbers and plan the next steps.
 
 ### Tips to keep your roadmap on track
 
-- Start small and grow. Two or three call types done well beat ten done badly.
+- Start with insight. Analytics tells you where AI will make the biggest difference.
 
-- Keep your team involved from day one.
+- Mix quick wins with bigger projects so the team sees progress early.
 
-- Agree your success measures before you start, and look at them every month.
+- Involve your agents and team leaders from day one.
 
-- Treat the AI agent as part of the team, with a clear job and someone looking after it.
+- Agree your success measures up front and review them every month.
 
 ### Where we can help
 
- If you'd like help shaping your 2027 roadmap, choosing your first call types or working out the return on investment, have a look at our services or get in touch. I've also built an ROI tool that turns your numbers into a clear business case, and I'm happy to take you through it.
+ We work with a wide range of technology partners across voice AI, contact centre platforms, analytics, quality and workforce tools, so we can help you choose the right mix for your contact centre rather than a one-size-fits-all product. Have a look at our services or get in touch. I've also built an ROI tool that turns your numbers into a clear business case, and I'm happy to take you through it.
 
 ### FAQ
 
-### How long does it take to roll out Contact Centre AI?
+### What can Contact Centre AI do besides answering calls?
 
- For a first phase covering two or three call types, plan for a few months from planning to launch, including testing with real callers.
+ It can analyse every conversation, support agents live, write call summaries, send proactive customer updates, train and coach agents, and score quality across all interactions.
 
-### When should we start planning for 2027?
+### Where should we start with AI in our contact centre?
 
- Now is ideal. Use the quiet weeks around Christmas to gather your numbers and pick your first call types, ready to start in January.
+ Start with insight from conversation analytics, then pick quick wins such as automatic summaries and agent assist alongside a focused AI voice agent pilot.
 
-### Do we need to replace our phone system first?
+### Do we need to replace our contact centre platform to use AI?
 
- Usually not. Most AI voice agents can work alongside your current system, as long as calls can be routed to it and transferred back.
+ Not always. Many AI tools work alongside your existing systems, though a platform review can make sense if your contract is ending.
 
 ## Blog: TalkCX has partnered with SystemsX: AI quality assurance and coaching for your whole team
 https://talkcx.co.uk/blog/talkcx-systemsx-partnership.html (2026-12-09)
