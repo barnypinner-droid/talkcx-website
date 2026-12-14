@@ -1335,6 +1335,59 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: TalkCX has partnered with CommBox: Contact Centre AI for every channel, not just the phone
+https://talkcx.co.uk/blog/talkcx-commbox-partnership.html (2026-12-15)
+
+I'm pleased to say TalkCX is now a reseller partner of CommBox, the omnichannel conversational AI and customer engagement platform. I can now offer CommBox to contact centres across the UK and EMEA.
+
+ Most of my work so far has been about the phone: helping contact centres hand routine calls to an AI voice agent built on PolyAI. But customers don't only call. They message on WhatsApp, use the chat on your website, send emails and reply to texts. CommBox is built for those conversations.
+
+### Why the other channels matter
+
+ In a lot of contact centres, the phone gets the attention and the budget, while digital channels grow on the side. WhatsApp sits in one tool, email in a shared inbox and web chat somewhere else. Agents switch between screens, and customers repeat themselves when they move from one channel to another.
+
+ Adding Contact Centre AI to just one of those channels helps, but it leaves the rest of the work where it was. The bigger win comes when the routine questions are handled on every channel, and your people see the whole conversation in one place when they do need to step in.
+
+### What CommBox does
+
+ CommBox brings customer conversations and AI automation together on one platform. The parts I expect most contact centres to start with are:
+
+- AI agents on digital channels that answer questions and complete tasks, such as order tracking, appointment booking and payments, across web chat, WhatsApp, Messenger, SMS and email.
+
+- One agent workspace where your team picks up any conversation, on any channel, with the history in front of them.
+
+- Outbound campaigns for reminders, updates and follow-ups on the channels customers actually read.
+
+- Analytics so you can see what customers are asking about and where the AI or the team needs help.
+
+ It has prebuilt integrations with systems many contact centres already use, including Salesforce, Microsoft Dynamics and Zendesk, and workflows can be built without code.
+
+### How it fits with an AI call centre
+
+ I see the two working well side by side:
+
+- AI voice agents answer the routine calls quickly, at any hour.
+
+- CommBox does the same for messages and email, and gives your team one place to handle everything the AI hands over.
+
+ Together they cover the main ways customers get in touch, so routine questions get answered wherever they start, and your people spend their time on the conversations that need them.
+
+### What it means for you
+
+- Every channel covered. The routine questions get answered whether customers call, message or email.
+
+- Less switching for your team. One workspace instead of a tool per channel.
+
+- One point of contact. You deal with me, whether you're looking at voice AI, digital channels or both.
+
+- Honest advice. If you don't need it, I'll tell you. Some contact centres get more from tidying up one channel first than from adding another platform.
+
+### What doesn't change
+
+ Every conversation with TalkCX still starts with your calls, your customers and your team. CommBox is one more option I can bring in when messaging, email or a joined-up agent workspace is the problem you're trying to solve.
+
+ If you're wondering how much of your WhatsApp, chat or email traffic could be handled by AI, or how Contact Centre AI fits across your whole operation, I'd be happy to talk it through.
+
 ## Blog: Automating customer emails with Contact Centre AI: six tips to clear the inbox
 https://talkcx.co.uk/blog/automating-customer-emails-contact-centre-ai.html (2026-12-14)
 
