@@ -1335,6 +1335,71 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: Automating customer emails with Contact Centre AI: six tips to clear the inbox
+https://talkcx.co.uk/blog/automating-customer-emails-contact-centre-ai.html (2026-12-14)
+
+Phone calls get most of the attention, but for many contact centres the email inbox is where the real backlog lives. Emails wait hours or days for a reply, customers chase, and every chaser adds to the pile. The good news is that email is one of the easiest places to start with Contact Centre AI. Emails arrive as text, many follow familiar patterns, and you can review what AI does before anything goes out.
+
+### What Contact Centre AI can do with customer emails
+
+ There are four main jobs AI can help with in the inbox:
+
+- Sort and route. AI reads each email, works out what it's about and how urgent it is, and sends it to the right queue or person. No more manual triage first thing in the morning.
+
+- Answer the common questions. For straightforward questions (opening hours, delivery times, how to reset a password, where to find a form) AI can reply instantly using your own knowledge base and policies.
+
+- Draft replies for your team. For everything else, AI can write a suggested reply that your agent checks, edits and sends. Agents start from a good draft instead of a blank page.
+
+- Summarise long threads. When a customer has emailed five times, AI can give the agent a short summary of what's happened so far, so they can pick it up in seconds.
+
+### Six tips for automating your email
+
+### 1. Start by understanding your inbox
+
+ Take a few weeks of emails and group them by reason. You'll usually find a handful of topics make up a big share of the volume. Those are your first candidates for automation.
+
+### 2. Begin with triage and drafts
+
+ Sorting and drafting are low risk, because a person still decides what gets sent. They save time from day one and help your team get comfortable with AI before you let it reply on its own.
+
+### 3. Let AI answer only what it knows well
+
+ Fully automated replies work best for simple, factual questions where the answer comes straight from your knowledge base. Keep anything involving complaints, money, account changes or personal circumstances with your team, or with AI drafting for a person to check.
+
+### 4. Keep your knowledge base up to date
+
+ AI answers are only as good as the information behind them. Make one place the source of truth for policies, prices and processes, and give someone the job of keeping it current. It helps your agents too.
+
+### 5. Make it easy to reach a person
+
+ Every automated reply should make it clear how the customer can get help from a person if the answer didn't solve their problem. A simple "reply to this email and one of the team will pick it up" keeps trust high.
+
+### 6. Measure and keep improving
+
+ Track response times, how many emails AI sorts or answers, how often agents change AI drafts, and customer satisfaction. If agents keep editing the same kind of draft, that's a sign the knowledge base or instructions need a tweak.
+
+### Joining up email with your other channels
+
+ Email works best when it's part of the bigger picture. If AI is already helping on the phone or webchat, use the same knowledge base and the same tone of voice across every channel, so customers get the same answer however they get in touch. Conversation analytics across calls and emails will also show you which questions keep coming up, so you can fix the root cause and reduce contact altogether.
+
+### How TalkCX can help
+
+ We help UK contact centres find the right places to use AI across calls, chat and email, and get it live with the right checks in place. See our services or get in touch for a friendly chat about your inbox.
+
+### FAQ
+
+### Can AI reply to customer emails on its own?
+
+ Yes, for simple, factual questions answered from your knowledge base. For complaints, account changes and anything sensitive, it's better to have AI draft a reply for an agent to check.
+
+### What's the easiest way to start automating contact centre emails?
+
+ Start with AI sorting and routing emails and drafting replies for your agents. It saves time straight away and keeps a person in control of what's sent.
+
+### Will customers know the reply came from AI?
+
+ Be open about it. A short note that the reply was automated, with an easy way to reach a person, keeps customers' trust.
+
 ## Blog: Customer service AI your callers will welcome: start with the routine calls
 https://talkcx.co.uk/blog/customer-service-ai-routine-calls.html (2026-12-11)
 
