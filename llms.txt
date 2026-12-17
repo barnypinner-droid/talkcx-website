@@ -6,7 +6,7 @@ TalkCX is built on 25+ years of contact centre experience across five industries
 
 Plans are sold in tokens: 1 token = 30 seconds of AI voice or 1 digital conversation (website chat, WhatsApp or SMS). Local business plans are per site per month on 24-month contracts with free setup: Out of Hours £100 (800 tokens a month), In-House £200 (1,600) and Connected £250 (1,800, includes booking system integration). Plans for growing businesses and contact centres run for 3 years: Panther £625 a month (75,000 tokens a year), Jaguar £1,250 (150,000), Tiger £2,500 (300,000), Lion £5,000 (600,000); Enterprise from 1.2 million tokens a year on request. Pay as you go and extra usage is 10p a token (20p a voice minute, 10p a digital conversation). Prices exclude VAT.
 
-TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: info@talkcx.co.uk. Book a call: https://calendar.app.google/L8kcdCoEQL7EJN2VA
+TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: info@talkcx.co.uk. LinkedIn: https://www.linkedin.com/company/talkcx/ Book a call: https://calendar.app.google/L8kcdCoEQL7EJN2VA
 
 ## Pages
 
