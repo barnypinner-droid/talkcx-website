@@ -102,6 +102,7 @@ FOOT = f"""
         <ul>
           <li><a href="mailto:info@talkcx.co.uk">info@talkcx.co.uk</a></li>
           <li><a href="../contact.html">Contact page</a></li>
+          <li><a href="https://www.linkedin.com/company/talkcx/" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
     </div>
