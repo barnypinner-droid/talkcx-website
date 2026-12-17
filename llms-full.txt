@@ -1335,6 +1335,75 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: Automating WhatsApp and SMS with Contact Centre AI: seven tips for messaging customers
+https://talkcx.co.uk/blog/automating-whatsapp-sms-contact-centre-ai.html (2026-12-17)
+
+More and more customers would rather send a quick message than wait on hold. WhatsApp and SMS fit around their day: they can ask a question on the bus and pick up the reply later. For contact centres, messaging is also one of the best places to use Contact Centre AI. Conversations are short, the questions are often routine, and customers are happy to get an instant answer in the same thread.
+
+### What Contact Centre AI can do in messaging
+
+ AI can help on messaging channels in four main ways:
+
+- Answer common questions instantly. Opening hours, order status, appointment times, how to make a payment. AI replies in seconds, at any time of day, using your own knowledge base.
+
+- Complete simple tasks. When it's connected to your systems, an AI agent can check an order, confirm or change an appointment, or take a meter reading without a person getting involved.
+
+- Send proactive updates. Delivery updates, appointment reminders and "your engineer is on the way" messages stop many calls before they happen, and customers can reply if they need something.
+
+- Route and hand over. When a conversation needs a person, AI can gather the details, work out where it should go and pass it to an agent with a summary, so the customer doesn't repeat themselves.
+
+### Seven tips for automating WhatsApp and SMS
+
+### 1. Start with your most common questions
+
+ Look at your top call and email reasons. The ones that need a short, factual answer or a quick lookup are ideal for messaging. Start with a handful and add more as you go.
+
+### 2. Turn calls into messages
+
+ Give callers the option to switch to WhatsApp or SMS while they wait. Many people would rather get a message they can reply to than stay on hold, and it takes pressure off your queue at busy times.
+
+### 3. Keep messages short and friendly
+
+ Messaging isn't email. Use short sentences, one question at a time, and simple buttons or quick replies where your platform supports them. Write in the same tone of voice your best agents use.
+
+### 4. Use proactive messages to prevent contact
+
+ Think about the moments that trigger "where's my...?" calls and send an update before the customer has to ask. Make sure every proactive message says what happens next and how to reply.
+
+### 5. Make the handover to a person seamless
+
+ Customers should be able to ask for a person at any time. When they do, pass the full conversation to the agent so they can pick it up straight away. Set clear rules for when AI should hand over, such as complaints, vulnerable customers or anything it can't answer confidently.
+
+### 6. Follow the rules on consent and privacy
+
+ Only send marketing messages to people who have agreed to receive them, and keep service messages to service. Be careful with personal data in messages, and verify identity before sharing account details. If you're unsure, check the ICO's guidance on electronic marketing and data protection.
+
+### 7. Use one knowledge base across every channel
+
+ Customers expect the same answer whether they call, email or message you. Run your AI voice agent, email and messaging from one up-to-date knowledge base, and review conversations regularly to spot gaps and improve answers.
+
+### Measuring success
+
+ Track how many conversations AI resolves on its own, how quickly customers get a reply, how often they ask for a person and how satisfied they are afterwards. Watch your call volumes too: a well-run messaging channel often means fewer calls about the same topics.
+
+### How TalkCX can help
+
+ We help UK contact centres use AI across voice, email and messaging, from picking the right first use cases to getting it live with the right checks in place. See our services or get in touch for a friendly chat.
+
+### FAQ
+
+### Can Contact Centre AI reply to WhatsApp messages automatically?
+
+ Yes. AI can answer common questions and complete simple tasks on WhatsApp and SMS, and hand over to a person when the conversation needs one.
+
+### Is WhatsApp or SMS better for customer service?
+
+ Both have a place. WhatsApp suits two-way conversations and richer content, while SMS reaches almost every phone and works well for short updates and reminders.
+
+### Do we need customers' consent to message them?
+
+ For marketing messages, yes. Service messages about something a customer has asked for are treated differently, but you should still follow ICO guidance and handle personal data carefully.
+
 ## Blog: TalkCX has partnered with CommBox: Contact Centre AI for every channel, not just the phone
 https://talkcx.co.uk/blog/talkcx-commbox-partnership.html (2026-12-15)
 
