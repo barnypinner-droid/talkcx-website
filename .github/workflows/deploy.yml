@@ -37,3 +37,22 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    # Ping Bing and other IndexNow engines with pages changed in this push.
+    # Run the workflow by hand (Run workflow) to submit every page.
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Submit changed URLs to IndexNow
+        run: |
+          sleep 30
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 tools/indexnow.py --all
+          else
+            python3 tools/indexnow.py
+          fi
