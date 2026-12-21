@@ -1335,6 +1335,77 @@ No. All prices exclude VAT.
 
  Book a call
 
+## Blog: Automating after-call work: how AI call summaries give your contact centre time back
+https://talkcx.co.uk/blog/automating-after-call-work-ai-call-summaries.html (2026-12-21)
+
+Every call has a tail. Once the customer hangs up, the agent writes notes, picks a wrap code, updates the CRM and sets any follow-up tasks. It's important work, but it's repetitive, it varies from agent to agent, and it keeps people away from the next caller. Automating after-call work is one of the quickest wins in any AI call centre, and your team will feel the difference from day one.
+
+### What AI can do after a call
+
+ With the call recorded and transcribed, AI can take on most of the wrap-up:
+
+- Write the call summary. A short, consistent note of why the customer called, what was agreed and what happens next.
+
+- Pick out the key details. Names, account or order numbers, dates, amounts and any promises made on the call.
+
+- Suggest the wrap code. AI proposes the right outcome or disposition code for the agent to confirm.
+
+- Update your CRM. Notes and fields go straight into the customer record, so the next agent has the full story.
+
+- Create follow-up tasks. If the agent promised a callback or an email, AI can set the task or draft the message.
+
+### Why it's worth doing
+
+ Shorter wrap-up means agents are ready for the next call sooner, which helps queues at busy times. Notes become consistent, so anyone picking up the customer next can see what happened at a glance. And your data improves: accurate wrap codes and summaries make reporting and conversation analytics far more useful. Agents usually welcome it too, because it takes away one of the least enjoyable parts of the job.
+
+### Six tips for automating after-call work
+
+### 1. Start with a clear summary template
+
+ Decide what a good note looks like: reason for call, what was done, outcome and next steps. Give AI that structure so every summary follows the same format.
+
+### 2. Keep agents in the loop at first
+
+ Let agents review and edit the summary before it's saved. It builds trust, catches any mistakes early and shows you where the template needs tuning. Many teams move to automatic saving once accuracy is consistently high.
+
+### 3. Tidy up your wrap codes
+
+ If you have dozens of overlapping codes, AI will struggle as much as your agents do. Simplify the list first, then let AI suggest the best match.
+
+### 4. Connect it to your CRM properly
+
+ The biggest time saving comes when summaries and key fields land in the right place automatically. Map which details go into which fields, and test with real calls before you switch it on for everyone.
+
+### 5. Handle personal data carefully
+
+ Make sure summaries don't store card numbers or other sensitive details they shouldn't, and that recordings and transcripts follow your retention and data protection rules.
+
+### 6. Measure the time you get back
+
+ Track average after-call work time before and after, along with note quality and agent feedback. It's one of the easiest AI benefits to measure, which makes it a great way to build the case for your next project.
+
+### A great first step with Contact Centre AI
+
+ Automatic call summaries sit quietly in the background, need no change for your customers and help every agent on every call. That makes them one of the lowest-risk ways to start with Contact Centre AI, and a natural partner to agent assist and AI voice agents later on.
+
+### How TalkCX can help
+
+ We help UK contact centres choose and roll out AI that saves time for agents and improves the customer experience, from call summaries to AI voice agents. See our services or get in touch for a friendly chat.
+
+### FAQ
+
+### What is after-call work in a contact centre?
+
+ It's everything an agent does once the call ends: writing notes, choosing a wrap code, updating the CRM and setting follow-up tasks.
+
+### How accurate are AI call summaries?
+
+ They're usually very good on clear calls, especially with a set template. Start with agents reviewing summaries, then move to automatic saving once accuracy is consistently high.
+
+### Do AI call summaries work with our existing CRM?
+
+ Most modern tools can send summaries and key fields into common CRMs. It's worth testing the field mapping with real calls before rolling out.
+
 ## Blog: Automating WhatsApp and SMS with Contact Centre AI: seven tips for messaging customers
 https://talkcx.co.uk/blog/automating-whatsapp-sms-contact-centre-ai.html (2026-12-17)
 
