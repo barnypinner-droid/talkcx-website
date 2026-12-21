@@ -32,6 +32,7 @@ TalkCX Ltd, company number 17529587, 66 Paul Street, London EC2A 4NA. Contact: i
 
 ## Blog
 
+- [Automating after-call work: how AI call summaries give your contact centre time back](https://talkcx.co.uk/blog/automating-after-call-work-ai-call-summaries.html): After-call work quietly eats agent time. Here's how AI call summaries and CRM updates work in an AI call centre, and six practical tips for rolling them out.
 - [Automating WhatsApp and SMS with Contact Centre AI: seven tips for messaging customers](https://talkcx.co.uk/blog/automating-whatsapp-sms-contact-centre-ai.html): Customers love messaging, and it's a great channel for Contact Centre AI. Here's how AI can answer, update and route WhatsApp and SMS conversations, with seven practical tips to get started.
 - [TalkCX has partnered with CommBox: Contact Centre AI for every channel, not just the phone](https://talkcx.co.uk/blog/talkcx-commbox-partnership.html): TalkCX is now a reseller partner of CommBox, the omnichannel conversational AI platform. Here's how WhatsApp, chat, email and SMS fit alongside AI voice agents in your contact centre.
 - [Automating customer emails with Contact Centre AI: six tips to clear the inbox](https://talkcx.co.uk/blog/automating-customer-emails-contact-centre-ai.html): Email queues are often the slowest channel in a contact centre. Here's how Contact Centre AI can sort, answer and summarise customer emails, and six practical tips for getting started.
